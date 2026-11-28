@@ -1,0 +1,60 @@
+name: Daily update
+# 毎朝 6:10（日本時間）に FIS・全日本スキー・スノーボード連盟・各スキー場の公式を読み、変わった欄だけを書き換える。
+# 変わった面だけ sitemap の lastmod を今日にして、その URL を IndexNow に送る。元が変わらない日は何もコミットしない。
+on:
+  schedule:
+    - cron: "10 21 * * *"
+  workflow_dispatch:
+concurrency:
+  group: daily-update
+  cancel-in-progress: false
+permissions:
+  contents: write
+  pages: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Fetch official sources and update sections
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: node tools/daily/update.js
+      - name: Commit if something changed
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A -- . ':!.daily-changed.txt'
+          if git diff --cached --quiet; then echo "changed=0" >> "$GITHUB_OUTPUT"; echo "変わりなし"; exit 0; fi
+          git commit -m "毎朝の更新 $(TZ=Asia/Tokyo date +%Y-%m-%d)"
+          git pull --rebase origin main
+          git push
+          echo "changed=1" >> "$GITHUB_OUTPUT"
+      - name: Request a Pages build (bot の push でも公開を確実に)
+        if: steps.commit.outputs.changed == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" --silent || echo "Pages build の依頼に失敗（自動の公開を待つ）"
+      - name: IndexNow (changed pages only)
+        if: steps.commit.outputs.changed == '1' && hashFiles('.daily-changed.txt') != ''
+        run: |
+          sleep 90
+          HOST=xn--zckzb0b.jp
+          KEY=$(ls [0-9a-f]*.txt | grep -E '^[0-9a-f]{32}\.txt$' | head -1 | sed 's/\.txt$//')
+          BODY=$(python3 -c "import json,sys;u=[l.strip() for l in open('.daily-changed.txt') if l.strip()];print(json.dumps({'host':'$HOST','key':'$KEY','keyLocation':'https://$HOST/$KEY.txt','urlList':u}))")
+          curl -sS -o /dev/null -w "IndexNow HTTP %{http_code}\n" -X POST "https://api.indexnow.org/indexnow" -H "Content-Type: application/json; charset=utf-8" -d "$BODY"
+      - name: Report to tower-board
+        if: always()
+        env:
+          TOWER_URL: ${{ vars.TOWER_URL }}
+          TOWER_TOKEN: ${{ secrets.TOWER_REPORT_TOKEN }}
+          STATUS: ${{ job.status }}
+        run: |
+          if [ -z "$TOWER_URL" ] || [ -z "$TOWER_TOKEN" ]; then echo "tower の設定なし"; exit 0; fi
+          if [ "$STATUS" = "success" ]; then S="動作中"; T="スノボ.jp 毎朝の更新 済み"; else S="止まり"; T="スノボ.jp 毎朝の更新 失敗（Actions のログを見る）"; fi
+          curl -s -o /dev/null -w "tower %{http_code}\n" -X POST "$TOWER_URL/beat" -H "Authorization: Bearer $TOWER_TOKEN" -H "content-type: application/json" -d "{\"ai\":\"actions-snobo\",\"status\":\"$S\",\"task\":\"$T\",\"stale_min\":1560}"
