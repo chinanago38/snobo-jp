@@ -92,3 +92,55 @@ footer .small{font-size:12px;opacity:.8;line-height:1.7}
 @media(max-width:400px){.menu-btn{padding:6px 8px;font-size:12.5px}.logo{font-size:19px}}
 .fig{margin:14px 0;padding:10px;background:#fff;border:1px solid var(--line);border-radius:var(--r)}.fig svg{display:block;width:100%;height:auto}.fig figcaption{font-size:13px;color:var(--sub);margin-top:6px}
 .medal{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}.medal div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px;text-align:center}.medal b{display:block;font-size:26px}.medal .g{color:#b8860b}.medal .s{color:#7c8aa5}.medal .b{color:#a0522d}
+/* 11/29 組み替え：アイコン付きの見出し・節の箱・カード・注意の箱・流れの図 */
+h2.hic{display:flex;align-items:center;gap:10px;padding:10px 14px 10px 10px;border-left:0;background:linear-gradient(100deg,var(--ice),#f4fbff 70%);border:1px solid var(--ice2)}
+h2.hic .ic{flex:none;width:38px;height:38px;border-radius:11px;display:flex;align-items:center;justify-content:center;background:linear-gradient(150deg,var(--blue),var(--deep));color:#fff;box-shadow:0 3px 8px rgba(11,58,110,.18)}
+h2.hic .ic svg{width:22px;height:22px}
+h2.hic .ic-medal{background:linear-gradient(150deg,#e0a81e,#b4730a)}
+h2.hic .ic-tv{background:linear-gradient(150deg,#e2557f,#a62a57)}
+h2.hic .ic-board{background:linear-gradient(150deg,#2bb3a3,#137565)}
+h2.hic .ic-mtn{background:linear-gradient(150deg,#4fa3e0,#245f9e)}
+h2.hic .ic-person{background:linear-gradient(150deg,#7a6ce0,#4a3aa8)}
+h2.hic .ic-trick{background:linear-gradient(150deg,#f08a3c,#c25512)}
+h2.hic .ic-yen{background:linear-gradient(150deg,#5bb85a,#2d7e2c)}
+section.blk{background:#fff;border:1px solid var(--line);border-radius:18px;padding:2px 14px 14px;margin:26px 0;box-shadow:0 4px 14px rgba(11,58,110,.05)}
+section.blk>h2.hic{margin:-2px -14px 14px;border-radius:17px 17px 0 0;border-width:0 0 1px}
+p.intro{font-size:16.5px;margin:6px 0 12px;padding-left:12px;border-left:4px solid var(--ice2)}
+.pgrid{display:grid;grid-template-columns:1fr;gap:10px;margin:12px 0;counter-reset:pc}
+.pc{counter-increment:pc;position:relative;background:linear-gradient(180deg,#f8fcff,#fff);border:1px solid var(--line);border-radius:14px;padding:12px 12px 12px 46px}
+.pc:before{content:counter(pc);position:absolute;left:11px;top:13px;width:25px;height:25px;border-radius:8px;background:var(--ice);color:var(--blue);font-weight:800;font-size:13px;text-align:center;line-height:25px}
+.pc p{margin:0;font-size:15.5px}
+.callout{display:flex;gap:10px;align-items:flex-start;background:#fff8e6;border:1px solid #f1d9a0;border-left:5px solid var(--gold);border-radius:12px;padding:12px;margin:12px 0}
+.callout .ic{flex:none;width:26px;height:26px;color:var(--gold)}
+.callout svg{width:26px;height:26px}
+.callout p{margin:0;font-size:15.5px}
+ol.flow{list-style:none;padding:0;margin:14px 0;counter-reset:fl;display:grid;gap:22px}
+ol.flow li{counter-increment:fl;position:relative;background:#fff;border:2px solid var(--ice2);border-radius:14px;padding:12px 12px 12px 56px}
+ol.flow li:before{content:counter(fl);position:absolute;left:12px;top:50%;transform:translateY(-50%);width:32px;height:32px;border-radius:50%;background:linear-gradient(150deg,var(--blue),var(--deep));color:#fff;font-weight:800;text-align:center;line-height:32px}
+ol.flow li:not(:last-child):after{content:"";position:absolute;left:50%;bottom:-19px;margin-left:-9px;border:9px solid transparent;border-top:11px solid var(--blue);border-bottom:0}
+ol.flow p{margin:0}
+ul.chkgrid{list-style:none;padding:0;margin:12px 0;display:grid;gap:8px}
+ul.chkgrid li{display:flex;gap:8px;align-items:flex-start;background:#f4fbff;border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+ul.chkgrid .ic{flex:none;width:22px;height:22px;color:var(--blue);margin-top:3px}
+ul.chkgrid svg{width:22px;height:22px}
+.lbox{background:#fff;border:1px solid var(--line);border-left:6px solid var(--rose);border-radius:12px;padding:12px 14px}
+.points b{display:flex;align-items:center;gap:6px}
+.points b svg{width:22px;height:22px;color:var(--blue)}
+.ptgrid{display:grid;gap:8px}
+.points .ptgrid li{border:1px solid var(--line);border-radius:12px;background:#f8fcff;padding:9px 10px 9px 34px}
+.points .ptgrid li:first-child{border-top:1px solid var(--line)}
+.points .ptgrid li:before{left:10px;top:15px}
+.kv{position:relative;margin:10px 0 0;border-radius:16px;overflow:hidden;height:86px;border:1px solid var(--ice2)}
+.kv svg{display:block;width:100%;height:100%}
+.kv-ic{position:absolute;right:14px;top:50%;transform:translateY(-50%);width:58px;height:58px;border-radius:18px;background:linear-gradient(150deg,var(--blue),var(--deep));color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 16px rgba(11,58,110,.25)}
+.kv-ic svg{width:32px;height:32px}
+.kv-medal .kv-ic{background:linear-gradient(150deg,#e0a81e,#b4730a)}.kv-tv .kv-ic{background:linear-gradient(150deg,#e2557f,#a62a57)}.kv-board .kv-ic{background:linear-gradient(150deg,#2bb3a3,#137565)}.kv-person .kv-ic{background:linear-gradient(150deg,#7a6ce0,#4a3aa8)}
+.faq details{border-radius:14px}
+.faq details[open]{background:#f8fcff}
+.faq details p{padding-left:32px;position:relative}
+.faq details p:before{content:"A";position:absolute;left:0;top:2px;width:24px;height:24px;border-radius:6px;background:var(--blue);color:#fff;text-align:center;line-height:24px;font-size:13px;font-weight:700}
+ol.srcs{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+ol.srcs li{margin:0;background:#fff;border:1px solid var(--line);border-radius:999px;padding:3px 12px;font-size:13px}
+section.daily{background:#fff;border:1px solid var(--line);border-radius:18px;padding:2px 14px 12px;margin:22px 0}
+section.daily>h2{margin:-2px -14px 12px;border-radius:17px 17px 0 0;border:0;border-bottom:1px solid var(--ice2);background:linear-gradient(100deg,#fff3d6,#fffaf0);border-left:6px solid var(--gold)}
+@media(min-width:720px){.pgrid{grid-template-columns:1fr 1fr}.pgrid.one{grid-template-columns:1fr}.pgrid .pc:last-child:nth-child(odd){grid-column:1/-1}ul.chkgrid{grid-template-columns:1fr 1fr}.ptgrid{grid-template-columns:1fr 1fr}section.blk{padding:2px 20px 18px}section.blk>h2.hic{margin:-2px -20px 16px}.kv{height:110px}}
