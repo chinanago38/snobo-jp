@@ -111,7 +111,9 @@ function withYear(line) {
 }
 async function resortStatus(r) {
   const h = await get(r.official); const text = h.replace(/<!--[\s\S]*?-->/g, " ").replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, " ").replace(/<(br|\/p|\/li|\/h\d|\/tr|\/div|\/dt|\/dd|\/a)[^>]*>/gi, "\n").replace(/<[^>]+>/g, " ").replace(/&nbsp;/g, " ").replace(/&amp;/g, "&");
-  const c = candidates(text); let pick = await geminiPick(r.name, c); if (!pick) pick = rulePick(c);
+  const c = candidates(text);
+  if (r.kind === "公式の表示" && c.some((l) => withYear(l) === r.text)) return r.text; // 前に選んだ行がまだ公式にある＝変わっていない（AI の選び直しで揺らさない）
+  let pick = await geminiPick(r.name, c); if (!pick) pick = rulePick(c);
   const out = pick ? withYear(pick) : null; return out && (/\d{4}年\d{1,2}月\d{1,2}日/.test(out) || /延期|オープン中|営業中/.test(out)) ? out : null; // 日付も状況の語も無い見出しは使わない
 }
 // ---- 本体
