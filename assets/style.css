@@ -144,3 +144,9 @@ ol.srcs li{margin:0;background:#fff;border:1px solid var(--line);border-radius:9
 section.daily{background:#fff;border:1px solid var(--line);border-radius:18px;padding:2px 14px 12px;margin:22px 0}
 section.daily>h2{margin:-2px -14px 12px;border-radius:17px 17px 0 0;border:0;border-bottom:1px solid var(--ice2);background:linear-gradient(100deg,#fff3d6,#fffaf0);border-left:6px solid var(--gold)}
 @media(min-width:720px){.pgrid{grid-template-columns:1fr 1fr}.pgrid.one{grid-template-columns:1fr}.pgrid .pc:last-child:nth-child(odd){grid-column:1/-1}ul.chkgrid{grid-template-columns:1fr 1fr}.ptgrid{grid-template-columns:1fr 1fr}section.blk{padding:2px 20px 18px}section.blk>h2.hic{margin:-2px -20px 16px}.kv{height:110px}}
+/* 11/29 面の写真（Commons） */
+figure.photo{margin:12px 0 16px;border-radius:16px;overflow:hidden;background:#fff;border:1px solid var(--line);box-shadow:0 4px 14px rgba(11,58,110,.08)}
+figure.photo img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+figure.photo.contain img{aspect-ratio:auto;object-fit:contain;background:#fff;padding:8px}
+figure.photo figcaption{font-size:11.5px;color:var(--sub);padding:6px 10px;line-height:1.5;word-break:break-word}
+figure.photo figcaption a{color:var(--sub)}
