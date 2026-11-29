@@ -32,9 +32,9 @@
    "name": "富良野スキー場",
    "pref": "北海道",
    "official": "https://www.princehotels.co.jp/ski/furano/winter/",
-   "text": "2026-2027シーズンの営業開始は2026年11月28日（土）決定",
+   "text": "2026-2027シーズン 2026年11月28日（土）より営業中",
    "kind": "公式の表示",
-   "since": "2026-11-28"
+   "since": "2026-11-29"
   },
   {
    "slug": "grand-hirafu",
@@ -879,6 +879,98 @@
   }
  ],
  "races": {
+  "25532": {
+   "id": "25532",
+   "date": "2026-11-28",
+   "title": "review Big Air Big Air",
+   "cat": "WC",
+   "gender": "W",
+   "final": true,
+   "place": "Innsbruck",
+   "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=SB&raceid=25532",
+   "kind": "Women's Big Air",
+   "rows": [
+    {
+     "rank": 1,
+     "name": "MURASE Kokomo",
+     "nation": "JPN",
+     "score": "178.00"
+    },
+    {
+     "rank": 2,
+     "name": "REMANS Sky",
+     "nation": "BEL",
+     "score": "169.50"
+    },
+    {
+     "rank": 3,
+     "name": "NORMAN Hahna",
+     "nation": "USA",
+     "score": "153.00"
+    },
+    {
+     "rank": 18,
+     "name": "SUZUKI Momo",
+     "nation": "JPN",
+     "score": "90.25"
+    },
+    {
+     "rank": 26,
+     "name": "ISHII Himari",
+     "nation": "JPN",
+     "score": "27.00"
+    }
+   ]
+  },
+  "25533": {
+   "id": "25533",
+   "date": "2026-11-28",
+   "title": "review Big Air Big Air",
+   "cat": "WC",
+   "gender": "M",
+   "final": true,
+   "place": "Innsbruck",
+   "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=SB&raceid=25533",
+   "kind": "Men's Big Air",
+   "rows": [
+    {
+     "rank": 1,
+     "name": "BOUCHARD Eli",
+     "nation": "CAN",
+     "score": "185.75"
+    },
+    {
+     "rank": 2,
+     "name": "MILLINGER Damian",
+     "nation": "GER",
+     "score": "177.75"
+    },
+    {
+     "rank": 3,
+     "name": "OGIWARA Hiroto",
+     "nation": "JPN",
+     "score": "172.75"
+    },
+    {
+     "rank": 5,
+     "name": "WATANABE Hiromu",
+     "nation": "JPN",
+     "score": "163.25"
+    },
+    {
+     "rank": 8,
+     "name": "MIYAMURA Yuto",
+     "nation": "JPN",
+     "score": "89.00"
+    },
+    {
+     "rank": 12,
+     "name": "KITAYAMA Hakuto",
+     "nation": "JPN",
+     "score": "70.25"
+    }
+   ]
+  },
   "25594": {
    "id": "25594",
    "date": "2026-11-28",
@@ -956,6 +1048,24 @@
  },
  "news": [
   {
+   "date": "2026-11-29",
+   "title": "2026年11月28日のインスブルック（オーストリア）のW杯 男子ビッグエアの結果を載せました",
+   "url": "/world-cup/big-air/",
+   "src": "FIS"
+  },
+  {
+   "date": "2026-11-29",
+   "title": "2026年11月28日のインスブルック（オーストリア）のW杯 女子ビッグエアの結果を載せました",
+   "url": "/world-cup/big-air/",
+   "src": "FIS"
+  },
+  {
+   "date": "2026-11-29",
+   "title": "富良野スキー場の公式の営業案内が変わりました：2026-2027シーズン 2026年11月28日（土）より営業中",
+   "url": "https://www.princehotels.co.jp/ski/furano/winter/",
+   "src": "富良野スキー場"
+  },
+  {
    "date": "2026-11-28",
    "title": "札幌国際スキー場の公式の営業案内が変わりました：絶賛オープン中",
    "url": "https://www.sapporo-kokusai.jp/",
@@ -983,24 +1093,24 @@
  "log": [],
  "changed": {
   "index.html#d-week": {
-   "hash": "21ac62233465",
-   "date": "2026-11-28"
+   "hash": "3d5ee7b4feb7",
+   "date": "2026-11-29"
   },
   "index.html#d-latest": {
-   "hash": "bd53ae593e5c",
-   "date": "2026-11-28"
+   "hash": "5729ff0933b8",
+   "date": "2026-11-29"
   },
   "index.html#d-resorts": {
-   "hash": "7b2ce7e9ce2f",
-   "date": "2026-11-28"
+   "hash": "a17fabf5ba74",
+   "date": "2026-11-29"
   },
   "index.html#d-news": {
-   "hash": "870403520bdd",
-   "date": "2026-11-28"
+   "hash": "82d27b8ef803",
+   "date": "2026-11-29"
   },
   "world-cup/index.html#d-res-all": {
-   "hash": "b0334719453c",
-   "date": "2026-11-28"
+   "hash": "541bda35905a",
+   "date": "2026-11-29"
   },
   "world-cup/halfpipe/index.html#d-res-halfpipe": {
    "hash": "77ff5164b758",
@@ -1011,8 +1121,8 @@
    "date": "2026-11-28"
   },
   "world-cup/big-air/index.html#d-res-big-air": {
-   "hash": "77ff5164b758",
-   "date": "2026-11-28"
+   "hash": "b5f10eca55da",
+   "date": "2026-11-29"
   },
   "world-cup/alpine/index.html#d-res-alpine": {
    "hash": "10ef07bc0196",
@@ -1023,12 +1133,12 @@
    "date": "2026-11-28"
   },
   "japan-team/index.html#d-jpn": {
-   "hash": "9169ddc0898d",
-   "date": "2026-11-28"
+   "hash": "f2339cdc5766",
+   "date": "2026-11-29"
   },
   "resorts/hokkaido/index.html#d-status": {
-   "hash": "650c9e0e6727",
-   "date": "2026-11-28"
+   "hash": "dd98eecbb243",
+   "date": "2026-11-29"
   },
   "resorts/tohoku/index.html#d-status": {
    "hash": "3f5a114e3d7b",
@@ -1051,12 +1161,12 @@
    "date": "2026-11-28"
   },
   "resorts/index.html#d-status": {
-   "hash": "0d990f82bd56",
-   "date": "2026-11-28"
+   "hash": "54bdf3b96d7d",
+   "date": "2026-11-29"
   },
   "parks/index.html#d-status": {
-   "hash": "0d990f82bd56",
-   "date": "2026-11-28"
+   "hash": "54bdf3b96d7d",
+   "date": "2026-11-29"
   }
  }
 }
