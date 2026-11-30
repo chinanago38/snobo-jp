@@ -5,9 +5,9 @@
    "name": "スノーパーク イエティ",
    "pref": "静岡県",
    "official": "https://www.yeti-resort.com/",
-   "text": "2026年10月23日に営業開始（運営会社の発表）",
-   "kind": "編集部の確認",
-   "since": "2026-11-28"
+   "text": "2026年11月30日パーク営業はクローズさせて頂き 2026年12月1日～アイテム変更にて営業再開予定",
+   "kind": "公式の表示",
+   "since": "2026-11-30"
   },
   {
    "slug": "karuizawa",
@@ -1093,16 +1093,16 @@
  "log": [],
  "changed": {
   "index.html#d-week": {
-   "hash": "3d5ee7b4feb7",
-   "date": "2026-11-29"
+   "hash": "0237147ae145",
+   "date": "2026-11-30"
   },
   "index.html#d-latest": {
    "hash": "5729ff0933b8",
    "date": "2026-11-29"
   },
   "index.html#d-resorts": {
-   "hash": "a17fabf5ba74",
-   "date": "2026-11-29"
+   "hash": "aef122fea963",
+   "date": "2026-11-30"
   },
   "index.html#d-news": {
    "hash": "82d27b8ef803",
@@ -1157,16 +1157,16 @@
    "date": "2026-11-28"
   },
   "resorts/west/index.html#d-status": {
-   "hash": "35bb21664904",
-   "date": "2026-11-28"
+   "hash": "942339bdd921",
+   "date": "2026-11-30"
   },
   "resorts/index.html#d-status": {
-   "hash": "54bdf3b96d7d",
-   "date": "2026-11-29"
+   "hash": "10de2dc2b435",
+   "date": "2026-11-30"
   },
   "parks/index.html#d-status": {
-   "hash": "54bdf3b96d7d",
-   "date": "2026-11-29"
+   "hash": "10de2dc2b435",
+   "date": "2026-11-30"
   }
  }
 }
