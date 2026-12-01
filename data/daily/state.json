@@ -50,9 +50,9 @@
    "name": "かぐらスキー場",
    "pref": "新潟県",
    "official": "https://www.princehotels.co.jp/ski/kagura/winter/",
-   "text": "かぐらスキー場オープン延期のご案内",
+   "text": "【2026-2027】かぐらスキー場 2026年12月2日（水）よりオープンのご案内",
    "kind": "公式の表示",
-   "since": "2026-11-28"
+   "since": "2026-12-01"
   },
   {
    "slug": "marunuma",
@@ -68,9 +68,9 @@
    "name": "ウイングヒルズ白鳥リゾート",
    "pref": "岐阜県",
    "official": "https://winghills.net/",
-   "text": "2026⁻2027シーズンのOPEN予定は2026年12月11日（金）に決定",
+   "text": "2026年12月11日（金）OPENオープニング期間は駐車場無料",
    "kind": "公式の表示",
-   "since": "2026-11-28"
+   "since": "2026-12-01"
   },
   {
    "slug": "naeba",
@@ -104,9 +104,9 @@
    "name": "ルスツリゾートスキー場",
    "pref": "北海道",
    "official": "https://rusutsu.com/winter-lift-tickets/",
-   "text": "スキー場オープン延期のお知らせ",
+   "text": "2026年12月1日（火）より一部のコースにてスキー場OPEN決定",
    "kind": "公式の表示",
-   "since": "2026-11-28"
+   "since": "2026-12-01"
   },
   {
    "slug": "gala",
@@ -149,9 +149,9 @@
    "name": "野沢温泉スキー場",
    "pref": "長野県",
    "official": "https://nozawaski.com/",
-   "text": "～スキー場オープン延期のお知らせ～",
+   "text": "🌟⛄野沢温泉スキー場2026年12月2日（水） OPEN決定⛄🌟",
    "kind": "公式の表示",
-   "since": "2026-11-28"
+   "since": "2026-12-01"
   },
   {
    "slug": "geto",
@@ -1048,6 +1048,30 @@
  },
  "news": [
   {
+   "date": "2026-12-01",
+   "title": "かぐらスキー場の公式の営業案内が変わりました：【2026-2027】かぐらスキー場 2026年12月2日（水）よりオープンのご案内",
+   "url": "https://www.princehotels.co.jp/ski/kagura/winter/",
+   "src": "かぐらスキー場"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "ウイングヒルズ白鳥リゾートの公式の営業案内が変わりました：2026年12月11日（金）OPENオープニング期間は駐車場無料",
+   "url": "https://winghills.net/",
+   "src": "ウイングヒルズ白鳥リゾート"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "ルスツリゾートスキー場の公式の営業案内が変わりました：2026年12月1日（火）より一部のコースにてスキー場OPEN決定",
+   "url": "https://rusutsu.com/winter-lift-tickets/",
+   "src": "ルスツリゾートスキー場"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "野沢温泉スキー場の公式の営業案内が変わりました：🌟⛄野沢温泉スキー場2026年12月2日（水） OPEN決定⛄🌟",
+   "url": "https://nozawaski.com/",
+   "src": "野沢温泉スキー場"
+  },
+  {
    "date": "2026-11-29",
    "title": "2026年11月28日のインスブルック（オーストリア）のW杯 男子ビッグエアの結果を載せました",
    "url": "/world-cup/big-air/",
@@ -1101,12 +1125,12 @@
    "date": "2026-11-29"
   },
   "index.html#d-resorts": {
-   "hash": "aef122fea963",
-   "date": "2026-11-30"
+   "hash": "c289b6e15058",
+   "date": "2026-12-01"
   },
   "index.html#d-news": {
-   "hash": "82d27b8ef803",
-   "date": "2026-11-29"
+   "hash": "b4cc9e7646d8",
+   "date": "2026-12-01"
   },
   "world-cup/index.html#d-res-all": {
    "hash": "541bda35905a",
@@ -1137,8 +1161,8 @@
    "date": "2026-11-29"
   },
   "resorts/hokkaido/index.html#d-status": {
-   "hash": "dd98eecbb243",
-   "date": "2026-11-29"
+   "hash": "856bdf9ac8a4",
+   "date": "2026-12-01"
   },
   "resorts/tohoku/index.html#d-status": {
    "hash": "3f5a114e3d7b",
@@ -1149,24 +1173,24 @@
    "date": "2026-11-28"
   },
   "resorts/niigata/index.html#d-status": {
-   "hash": "adcb709fdb58",
-   "date": "2026-11-28"
+   "hash": "c825934d0c3c",
+   "date": "2026-12-01"
   },
   "resorts/nagano/index.html#d-status": {
-   "hash": "a2885c51c723",
-   "date": "2026-11-28"
+   "hash": "4c46a337d03e",
+   "date": "2026-12-01"
   },
   "resorts/west/index.html#d-status": {
-   "hash": "942339bdd921",
-   "date": "2026-11-30"
+   "hash": "2fc757122087",
+   "date": "2026-12-01"
   },
   "resorts/index.html#d-status": {
-   "hash": "10de2dc2b435",
-   "date": "2026-11-30"
+   "hash": "440abe01295f",
+   "date": "2026-12-01"
   },
   "parks/index.html#d-status": {
-   "hash": "10de2dc2b435",
-   "date": "2026-11-30"
+   "hash": "440abe01295f",
+   "date": "2026-12-01"
   }
  }
 }
