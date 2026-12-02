@@ -176,9 +176,9 @@
    "name": "志賀高原 焼額山スキー場",
    "pref": "長野県",
    "official": "https://www.princehotels.co.jp/ski/shiga/winter/",
-   "text": "2026年12月4日（金）プレオープン予定",
+   "text": "2026年12月4日（金）プレオープン決定",
    "kind": "公式の表示",
-   "since": "2026-11-28"
+   "since": "2026-12-03"
   },
   {
    "slug": "jam-katsuyama",
@@ -1048,6 +1048,12 @@
  },
  "news": [
   {
+   "date": "2026-12-03",
+   "title": "志賀高原 焼額山スキー場の公式の営業案内が変わりました：2026年12月4日（金）プレオープン決定",
+   "url": "https://www.princehotels.co.jp/ski/shiga/winter/",
+   "src": "志賀高原 焼額山スキー場"
+  },
+  {
    "date": "2026-12-01",
    "title": "かぐらスキー場の公式の営業案内が変わりました：【2026-2027】かぐらスキー場 2026年12月2日（水）よりオープンのご案内",
    "url": "https://www.princehotels.co.jp/ski/kagura/winter/",
@@ -1117,20 +1123,20 @@
  "log": [],
  "changed": {
   "index.html#d-week": {
-   "hash": "0237147ae145",
-   "date": "2026-11-30"
+   "hash": "2441d72f8157",
+   "date": "2026-12-03"
   },
   "index.html#d-latest": {
    "hash": "5729ff0933b8",
    "date": "2026-11-29"
   },
   "index.html#d-resorts": {
-   "hash": "c289b6e15058",
-   "date": "2026-12-01"
+   "hash": "980edb31c8ba",
+   "date": "2026-12-03"
   },
   "index.html#d-news": {
-   "hash": "b4cc9e7646d8",
-   "date": "2026-12-01"
+   "hash": "c3c04693d9bd",
+   "date": "2026-12-03"
   },
   "world-cup/index.html#d-res-all": {
    "hash": "541bda35905a",
@@ -1177,20 +1183,20 @@
    "date": "2026-12-01"
   },
   "resorts/nagano/index.html#d-status": {
-   "hash": "4c46a337d03e",
-   "date": "2026-12-01"
+   "hash": "d6493451d8ab",
+   "date": "2026-12-03"
   },
   "resorts/west/index.html#d-status": {
    "hash": "2fc757122087",
    "date": "2026-12-01"
   },
   "resorts/index.html#d-status": {
-   "hash": "440abe01295f",
-   "date": "2026-12-01"
+   "hash": "9da73ed68758",
+   "date": "2026-12-03"
   },
   "parks/index.html#d-status": {
-   "hash": "440abe01295f",
-   "date": "2026-12-01"
+   "hash": "9da73ed68758",
+   "date": "2026-12-03"
   }
  }
 }
