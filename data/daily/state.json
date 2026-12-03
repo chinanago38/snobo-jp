@@ -104,9 +104,9 @@
    "name": "ルスツリゾートスキー場",
    "pref": "北海道",
    "official": "https://rusutsu.com/winter-lift-tickets/",
-   "text": "2026年12月1日（火）より一部のコースにてスキー場OPEN決定",
+   "text": "2026年12月1日（火）より一部のコースにてスキー場営業中",
    "kind": "公式の表示",
-   "since": "2026-12-01"
+   "since": "2026-12-04"
   },
   {
    "slug": "gala",
@@ -167,9 +167,9 @@
    "name": "ダイナランドスキー場",
    "pref": "岐阜県",
    "official": "https://www.dynaland.co.jp/",
-   "text": "本日プレオープン2026年11月28日（土）、29日(日)2日間限定で営業いたします グランドオープンは2026年12月5日（土）です",
+   "text": "2026-27 シーズンのグランドオープンは 2026年12月5日（土）です 幅広ゲレンデにパークアイテム４ヒットご用意",
    "kind": "公式の表示",
-   "since": "2026-11-28"
+   "since": "2026-12-04"
   },
   {
    "slug": "yakebitai",
@@ -1048,6 +1048,18 @@
  },
  "news": [
   {
+   "date": "2026-12-04",
+   "title": "ルスツリゾートスキー場の公式の営業案内が変わりました：2026年12月1日（火）より一部のコースにてスキー場営業中",
+   "url": "https://rusutsu.com/winter-lift-tickets/",
+   "src": "ルスツリゾートスキー場"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "ダイナランドスキー場の公式の営業案内が変わりました：2026-27 シーズンのグランドオープンは 2026年12月5日（土）です 幅広ゲレンデにパークアイテム４ヒットご用意",
+   "url": "https://www.dynaland.co.jp/",
+   "src": "ダイナランドスキー場"
+  },
+  {
    "date": "2026-12-03",
    "title": "志賀高原 焼額山スキー場の公式の営業案内が変わりました：2026年12月4日（金）プレオープン決定",
    "url": "https://www.princehotels.co.jp/ski/shiga/winter/",
@@ -1123,20 +1135,20 @@
  "log": [],
  "changed": {
   "index.html#d-week": {
-   "hash": "2441d72f8157",
-   "date": "2026-12-03"
+   "hash": "4cbde0eeca69",
+   "date": "2026-12-04"
   },
   "index.html#d-latest": {
    "hash": "5729ff0933b8",
    "date": "2026-11-29"
   },
   "index.html#d-resorts": {
-   "hash": "980edb31c8ba",
-   "date": "2026-12-03"
+   "hash": "d87029b27b29",
+   "date": "2026-12-04"
   },
   "index.html#d-news": {
-   "hash": "c3c04693d9bd",
-   "date": "2026-12-03"
+   "hash": "3311fa760e03",
+   "date": "2026-12-04"
   },
   "world-cup/index.html#d-res-all": {
    "hash": "541bda35905a",
@@ -1167,8 +1179,8 @@
    "date": "2026-11-29"
   },
   "resorts/hokkaido/index.html#d-status": {
-   "hash": "856bdf9ac8a4",
-   "date": "2026-12-01"
+   "hash": "f53e61bec8b4",
+   "date": "2026-12-04"
   },
   "resorts/tohoku/index.html#d-status": {
    "hash": "3f5a114e3d7b",
@@ -1187,16 +1199,16 @@
    "date": "2026-12-03"
   },
   "resorts/west/index.html#d-status": {
-   "hash": "2fc757122087",
-   "date": "2026-12-01"
+   "hash": "59862a28024e",
+   "date": "2026-12-04"
   },
   "resorts/index.html#d-status": {
-   "hash": "9da73ed68758",
-   "date": "2026-12-03"
+   "hash": "1b84ec025281",
+   "date": "2026-12-04"
   },
   "parks/index.html#d-status": {
-   "hash": "9da73ed68758",
-   "date": "2026-12-03"
+   "hash": "1b84ec025281",
+   "date": "2026-12-04"
   }
  }
 }
