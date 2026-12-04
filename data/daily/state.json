@@ -41,9 +41,9 @@
    "name": "ニセコ東急 グラン・ヒラフ",
    "pref": "北海道",
    "official": "https://www.grand-hirafu.jp/",
-   "text": "2026-27シーズン オープン日決定のお知らせ｜2026年11月28日（土）の営業について",
+   "text": "【2026年12月12日営業開始】ニセコの朝は、「sanshoku」のおにぎりから。",
    "kind": "公式の表示",
-   "since": "2026-11-28"
+   "since": "2026-12-04"
   },
   {
    "slug": "kagura",
@@ -1049,6 +1049,12 @@
  "news": [
   {
    "date": "2026-12-04",
+   "title": "ニセコ東急 グラン・ヒラフの公式の営業案内が変わりました：【2026年12月12日営業開始】ニセコの朝は、「sanshoku」のおにぎりから。",
+   "url": "https://www.grand-hirafu.jp/",
+   "src": "ニセコ東急 グラン・ヒラフ"
+  },
+  {
+   "date": "2026-12-04",
    "title": "ルスツリゾートスキー場の公式の営業案内が変わりました：2026年12月1日（火）より一部のコースにてスキー場営業中",
    "url": "https://rusutsu.com/winter-lift-tickets/",
    "src": "ルスツリゾートスキー場"
@@ -1143,11 +1149,11 @@
    "date": "2026-11-29"
   },
   "index.html#d-resorts": {
-   "hash": "d87029b27b29",
+   "hash": "7e5718cb6c33",
    "date": "2026-12-04"
   },
   "index.html#d-news": {
-   "hash": "3311fa760e03",
+   "hash": "9f4246ccddd5",
    "date": "2026-12-04"
   },
   "world-cup/index.html#d-res-all": {
@@ -1179,7 +1185,7 @@
    "date": "2026-11-29"
   },
   "resorts/hokkaido/index.html#d-status": {
-   "hash": "f53e61bec8b4",
+   "hash": "d6ce12a718ed",
    "date": "2026-12-04"
   },
   "resorts/tohoku/index.html#d-status": {
@@ -1203,11 +1209,11 @@
    "date": "2026-12-04"
   },
   "resorts/index.html#d-status": {
-   "hash": "1b84ec025281",
+   "hash": "d226d9cf16b3",
    "date": "2026-12-04"
   },
   "parks/index.html#d-status": {
-   "hash": "1b84ec025281",
+   "hash": "d226d9cf16b3",
    "date": "2026-12-04"
   }
  }
