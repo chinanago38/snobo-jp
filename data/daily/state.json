@@ -86,9 +86,9 @@
    "name": "白馬八方尾根スキー場",
    "pref": "長野県",
    "official": "https://www.happo-one.jp/",
-   "text": "2026年11月20日 【スキー場オープンのお知らせ】2026-27シーズン 2026年11月22日（日）グランドオープン",
+   "text": "2026年12月5日 【運行情報】上部リフト営業開始のお知らせ",
    "kind": "公式の表示",
-   "since": "2026-11-28"
+   "since": "2026-12-05"
   },
   {
    "slug": "appi",
@@ -167,18 +167,18 @@
    "name": "ダイナランドスキー場",
    "pref": "岐阜県",
    "official": "https://www.dynaland.co.jp/",
-   "text": "2026-27 シーズンのグランドオープンは 2026年12月5日（土）です 幅広ゲレンデにパークアイテム４ヒットご用意",
+   "text": "2026年12月5日～ ダイナランドOPEN 情報",
    "kind": "公式の表示",
-   "since": "2026-12-04"
+   "since": "2026-12-05"
   },
   {
    "slug": "yakebitai",
    "name": "志賀高原 焼額山スキー場",
    "pref": "長野県",
    "official": "https://www.princehotels.co.jp/ski/shiga/winter/",
-   "text": "2026年12月4日（金）プレオープン決定",
+   "text": "2026年12月4日（金）プレオープン",
    "kind": "公式の表示",
-   "since": "2026-12-03"
+   "since": "2026-12-05"
   },
   {
    "slug": "jam-katsuyama",
@@ -1048,6 +1048,24 @@
  },
  "news": [
   {
+   "date": "2026-12-05",
+   "title": "白馬八方尾根スキー場の公式の営業案内が変わりました：2026年12月5日 【運行情報】上部リフト営業開始のお知らせ",
+   "url": "https://www.happo-one.jp/",
+   "src": "白馬八方尾根スキー場"
+  },
+  {
+   "date": "2026-12-05",
+   "title": "ダイナランドスキー場の公式の営業案内が変わりました：2026年12月5日～ ダイナランドOPEN 情報",
+   "url": "https://www.dynaland.co.jp/",
+   "src": "ダイナランドスキー場"
+  },
+  {
+   "date": "2026-12-05",
+   "title": "志賀高原 焼額山スキー場の公式の営業案内が変わりました：2026年12月4日（金）プレオープン",
+   "url": "https://www.princehotels.co.jp/ski/shiga/winter/",
+   "src": "志賀高原 焼額山スキー場"
+  },
+  {
    "date": "2026-12-04",
    "title": "ニセコ東急 グラン・ヒラフの公式の営業案内が変わりました：【2026年12月12日営業開始】ニセコの朝は、「sanshoku」のおにぎりから。",
    "url": "https://www.grand-hirafu.jp/",
@@ -1141,20 +1159,20 @@
  "log": [],
  "changed": {
   "index.html#d-week": {
-   "hash": "4cbde0eeca69",
-   "date": "2026-12-04"
+   "hash": "ff4fe41e5f0c",
+   "date": "2026-12-05"
   },
   "index.html#d-latest": {
    "hash": "5729ff0933b8",
    "date": "2026-11-29"
   },
   "index.html#d-resorts": {
-   "hash": "7e5718cb6c33",
-   "date": "2026-12-04"
+   "hash": "e92108f15746",
+   "date": "2026-12-05"
   },
   "index.html#d-news": {
-   "hash": "9f4246ccddd5",
-   "date": "2026-12-04"
+   "hash": "a8ab739c8192",
+   "date": "2026-12-05"
   },
   "world-cup/index.html#d-res-all": {
    "hash": "541bda35905a",
@@ -1201,20 +1219,20 @@
    "date": "2026-12-01"
   },
   "resorts/nagano/index.html#d-status": {
-   "hash": "d6493451d8ab",
-   "date": "2026-12-03"
+   "hash": "c2c30fb16ff3",
+   "date": "2026-12-05"
   },
   "resorts/west/index.html#d-status": {
-   "hash": "59862a28024e",
-   "date": "2026-12-04"
+   "hash": "6c4da15c94f1",
+   "date": "2026-12-05"
   },
   "resorts/index.html#d-status": {
-   "hash": "d226d9cf16b3",
-   "date": "2026-12-04"
+   "hash": "6524c68b05ff",
+   "date": "2026-12-05"
   },
   "parks/index.html#d-status": {
-   "hash": "d226d9cf16b3",
-   "date": "2026-12-04"
+   "hash": "6524c68b05ff",
+   "date": "2026-12-05"
   }
  }
 }
