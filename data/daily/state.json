@@ -86,9 +86,9 @@
    "name": "白馬八方尾根スキー場",
    "pref": "長野県",
    "official": "https://www.happo-one.jp/",
-   "text": "2026年12月5日 【運行情報】上部リフト営業開始のお知らせ",
+   "text": "2026年12月5日 【本日スキー場終日クローズのお知らせ】2026年12月6日（日）",
    "kind": "公式の表示",
-   "since": "2026-12-05"
+   "since": "2026-12-06"
   },
   {
    "slug": "appi",
@@ -176,9 +176,9 @@
    "name": "志賀高原 焼額山スキー場",
    "pref": "長野県",
    "official": "https://www.princehotels.co.jp/ski/shiga/winter/",
-   "text": "2026年12月4日（金）プレオープン",
+   "text": "第4ロマンスリフト 営業中",
    "kind": "公式の表示",
-   "since": "2026-12-05"
+   "since": "2026-12-06"
   },
   {
    "slug": "jam-katsuyama",
@@ -879,6 +879,74 @@
   }
  ],
  "races": {
+  "25487": {
+   "id": "25487",
+   "date": "2026-12-05",
+   "title": "review Parallel Giant Slalom Parallel Giant Slalom",
+   "cat": "WC",
+   "gender": "W",
+   "final": true,
+   "place": "Mylin",
+   "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=SB&raceid=25487",
+   "kind": "Women's Parallel Giant Slalom",
+   "rows": [
+    {
+     "rank": 1,
+     "name": "CAFFONT Elisa",
+     "nation": "ITA",
+     "score": ""
+    },
+    {
+     "rank": 2,
+     "name": "DEKKER Michelle",
+     "nation": "NED",
+     "score": ""
+    },
+    {
+     "rank": 3,
+     "name": "NADYRSHINA Sofiya",
+     "nation": "AIN",
+     "score": ""
+    },
+    {
+     "rank": 23,
+     "name": "OSHIMA Hinano",
+     "nation": "JPN",
+     "score": ""
+    }
+   ]
+  },
+  "25488": {
+   "id": "25488",
+   "date": "2026-12-05",
+   "title": "review Parallel Giant Slalom Parallel Giant Slalom",
+   "cat": "WC",
+   "gender": "M",
+   "final": true,
+   "place": "Mylin",
+   "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=SB&raceid=25488",
+   "kind": "Men's Parallel Giant Slalom",
+   "rows": [
+    {
+     "rank": 1,
+     "name": "AUNER Arvid",
+     "nation": "AUT",
+     "score": ""
+    },
+    {
+     "rank": 2,
+     "name": "MARCH Aaron",
+     "nation": "ITA",
+     "score": ""
+    },
+    {
+     "rank": 3,
+     "name": "BAUMEISTER Stefan",
+     "nation": "GER",
+     "score": ""
+    }
+   ]
+  },
   "25532": {
    "id": "25532",
    "date": "2026-11-28",
@@ -971,6 +1039,98 @@
     }
    ]
   },
+  "25536": {
+   "id": "25536",
+   "date": "2026-12-05",
+   "title": "review Big Air Big Air",
+   "cat": "WC",
+   "gender": "W",
+   "final": true,
+   "place": "Beijing",
+   "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=SB&raceid=25536",
+   "kind": "Women's Big Air",
+   "rows": [
+    {
+     "rank": 1,
+     "name": "MURASE Kokomo",
+     "nation": "JPN",
+     "score": "175.75"
+    },
+    {
+     "rank": 2,
+     "name": "SUZUKI Momo",
+     "nation": "JPN",
+     "score": "171.25"
+    },
+    {
+     "rank": 3,
+     "name": "POLUZZI Marilu",
+     "nation": "ITA",
+     "score": "146.50"
+    },
+    {
+     "rank": 5,
+     "name": "ISHII Himari",
+     "nation": "JPN",
+     "score": "79.00"
+    },
+    {
+     "rank": 7,
+     "name": "FUKADA Mari",
+     "nation": "JPN",
+     "score": "15.50"
+    }
+   ]
+  },
+  "25537": {
+   "id": "25537",
+   "date": "2026-12-05",
+   "title": "review Big Air Big Air",
+   "cat": "WC",
+   "gender": "M",
+   "final": true,
+   "place": "Beijing",
+   "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=SB&raceid=25537",
+   "kind": "Men's Big Air",
+   "rows": [
+    {
+     "rank": 1,
+     "name": "WATANABE Hiromu",
+     "nation": "JPN",
+     "score": "183.75"
+    },
+    {
+     "rank": 2,
+     "name": "OGIWARA Hiroto",
+     "nation": "JPN",
+     "score": "180.50"
+    },
+    {
+     "rank": 3,
+     "name": "MIYAMURA Yuto",
+     "nation": "JPN",
+     "score": "179.25"
+    },
+    {
+     "rank": 4,
+     "name": "KIMURA Kira",
+     "nation": "JPN",
+     "score": "178.75"
+    },
+    {
+     "rank": 10,
+     "name": "HASEGAWA Taiga",
+     "nation": "JPN",
+     "score": "87.00"
+    },
+    {
+     "rank": 17,
+     "name": "KITAYAMA Hakuto",
+     "nation": "JPN",
+     "score": "137.75"
+    }
+   ]
+  },
   "25594": {
    "id": "25594",
    "date": "2026-11-28",
@@ -1047,6 +1207,42 @@
   }
  },
  "news": [
+  {
+   "date": "2026-12-06",
+   "title": "2026年12月5日の北京（中国）のW杯 男子ビッグエアの結果を載せました",
+   "url": "/world-cup/big-air/",
+   "src": "FIS"
+  },
+  {
+   "date": "2026-12-06",
+   "title": "2026年12月5日の北京（中国）のW杯 女子ビッグエアの結果を載せました",
+   "url": "/world-cup/big-air/",
+   "src": "FIS"
+  },
+  {
+   "date": "2026-12-06",
+   "title": "2026年12月5日のMylin（中国）のW杯 女子パラレル大回転の結果を載せました",
+   "url": "/world-cup/alpine/",
+   "src": "FIS"
+  },
+  {
+   "date": "2026-12-06",
+   "title": "2026年12月5日のMylin（中国）のW杯 男子パラレル大回転の結果を載せました",
+   "url": "/world-cup/alpine/",
+   "src": "FIS"
+  },
+  {
+   "date": "2026-12-06",
+   "title": "白馬八方尾根スキー場の公式の営業案内が変わりました：2026年12月5日 【本日スキー場終日クローズのお知らせ】2026年12月6日（日）",
+   "url": "https://www.happo-one.jp/",
+   "src": "白馬八方尾根スキー場"
+  },
+  {
+   "date": "2026-12-06",
+   "title": "志賀高原 焼額山スキー場の公式の営業案内が変わりました：第4ロマンスリフト 営業中",
+   "url": "https://www.princehotels.co.jp/ski/shiga/winter/",
+   "src": "志賀高原 焼額山スキー場"
+  },
   {
    "date": "2026-12-05",
    "title": "白馬八方尾根スキー場の公式の営業案内が変わりました：2026年12月5日 【運行情報】上部リフト営業開始のお知らせ",
@@ -1159,24 +1355,24 @@
  "log": [],
  "changed": {
   "index.html#d-week": {
-   "hash": "ff4fe41e5f0c",
-   "date": "2026-12-05"
+   "hash": "03906741b85e",
+   "date": "2026-12-06"
   },
   "index.html#d-latest": {
-   "hash": "5729ff0933b8",
-   "date": "2026-11-29"
+   "hash": "2b581e2552fa",
+   "date": "2026-12-06"
   },
   "index.html#d-resorts": {
-   "hash": "e92108f15746",
-   "date": "2026-12-05"
+   "hash": "f74fa9dbf433",
+   "date": "2026-12-06"
   },
   "index.html#d-news": {
-   "hash": "a8ab739c8192",
-   "date": "2026-12-05"
+   "hash": "1dd95fde2bbb",
+   "date": "2026-12-06"
   },
   "world-cup/index.html#d-res-all": {
-   "hash": "541bda35905a",
-   "date": "2026-11-29"
+   "hash": "20f19af8471e",
+   "date": "2026-12-06"
   },
   "world-cup/halfpipe/index.html#d-res-halfpipe": {
    "hash": "77ff5164b758",
@@ -1187,20 +1383,20 @@
    "date": "2026-11-28"
   },
   "world-cup/big-air/index.html#d-res-big-air": {
-   "hash": "b5f10eca55da",
-   "date": "2026-11-29"
+   "hash": "6645a76f7c78",
+   "date": "2026-12-06"
   },
   "world-cup/alpine/index.html#d-res-alpine": {
-   "hash": "10ef07bc0196",
-   "date": "2026-11-28"
+   "hash": "df8a7ddf907d",
+   "date": "2026-12-06"
   },
   "world-cup/snowboard-cross/index.html#d-res-snowboard-cross": {
    "hash": "77ff5164b758",
    "date": "2026-11-28"
   },
   "japan-team/index.html#d-jpn": {
-   "hash": "f2339cdc5766",
-   "date": "2026-11-29"
+   "hash": "b6446e2fdd06",
+   "date": "2026-12-06"
   },
   "resorts/hokkaido/index.html#d-status": {
    "hash": "d6ce12a718ed",
@@ -1219,20 +1415,20 @@
    "date": "2026-12-01"
   },
   "resorts/nagano/index.html#d-status": {
-   "hash": "c2c30fb16ff3",
-   "date": "2026-12-05"
+   "hash": "103113a9b741",
+   "date": "2026-12-06"
   },
   "resorts/west/index.html#d-status": {
    "hash": "6c4da15c94f1",
    "date": "2026-12-05"
   },
   "resorts/index.html#d-status": {
-   "hash": "6524c68b05ff",
-   "date": "2026-12-05"
+   "hash": "63d813f103fb",
+   "date": "2026-12-06"
   },
   "parks/index.html#d-status": {
-   "hash": "6524c68b05ff",
-   "date": "2026-12-05"
+   "hash": "63d813f103fb",
+   "date": "2026-12-06"
   }
  }
 }
