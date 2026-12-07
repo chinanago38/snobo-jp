@@ -1131,6 +1131,74 @@
     }
    ]
   },
+  "25592": {
+   "id": "25592",
+   "date": "2026-12-06",
+   "title": "review Parallel Giant Slalom Parallel Giant Slalom",
+   "cat": "WC",
+   "gender": "W",
+   "final": true,
+   "place": "Mylin",
+   "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=SB&raceid=25592",
+   "kind": "Women's Parallel Giant Slalom",
+   "rows": [
+    {
+     "rank": 1,
+     "name": "NADYRSHINA Sofiya",
+     "nation": "AIN",
+     "score": ""
+    },
+    {
+     "rank": 2,
+     "name": "DEKKER Michelle",
+     "nation": "NED",
+     "score": ""
+    },
+    {
+     "rank": 3,
+     "name": "MADEROVA Zuzana",
+     "nation": "CZE",
+     "score": ""
+    },
+    {
+     "rank": 30,
+     "name": "OSHIMA Hinano",
+     "nation": "JPN",
+     "score": ""
+    }
+   ]
+  },
+  "25593": {
+   "id": "25593",
+   "date": "2026-12-06",
+   "title": "review Parallel Giant Slalom Parallel Giant Slalom",
+   "cat": "WC",
+   "gender": "M",
+   "final": true,
+   "place": "Mylin",
+   "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=SB&raceid=25593",
+   "kind": "Men's Parallel Giant Slalom",
+   "rows": [
+    {
+     "rank": 1,
+     "name": "RABANSER Tommy",
+     "nation": "ITA",
+     "score": ""
+    },
+    {
+     "rank": 2,
+     "name": "KARL Benjamin",
+     "nation": "AUT",
+     "score": ""
+    },
+    {
+     "rank": 3,
+     "name": "YANKOV Radoslav",
+     "nation": "BUL",
+     "score": ""
+    }
+   ]
+  },
   "25594": {
    "id": "25594",
    "date": "2026-11-28",
@@ -1207,6 +1275,18 @@
   }
  },
  "news": [
+  {
+   "date": "2026-12-07",
+   "title": "2026年12月6日のMylin（中国）のW杯 女子パラレル大回転の結果を載せました",
+   "url": "/world-cup/alpine/",
+   "src": "FIS"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "2026年12月6日のMylin（中国）のW杯 男子パラレル大回転の結果を載せました",
+   "url": "/world-cup/alpine/",
+   "src": "FIS"
+  },
   {
    "date": "2026-12-06",
    "title": "2026年12月5日の北京（中国）のW杯 男子ビッグエアの結果を載せました",
@@ -1355,24 +1435,24 @@
  "log": [],
  "changed": {
   "index.html#d-week": {
-   "hash": "03906741b85e",
-   "date": "2026-12-06"
+   "hash": "c9afab4bb17a",
+   "date": "2026-12-07"
   },
   "index.html#d-latest": {
-   "hash": "2b581e2552fa",
-   "date": "2026-12-06"
+   "hash": "32420560790c",
+   "date": "2026-12-07"
   },
   "index.html#d-resorts": {
    "hash": "f74fa9dbf433",
    "date": "2026-12-06"
   },
   "index.html#d-news": {
-   "hash": "1dd95fde2bbb",
-   "date": "2026-12-06"
+   "hash": "a084fe537f94",
+   "date": "2026-12-07"
   },
   "world-cup/index.html#d-res-all": {
-   "hash": "20f19af8471e",
-   "date": "2026-12-06"
+   "hash": "22a0a4a6b263",
+   "date": "2026-12-07"
   },
   "world-cup/halfpipe/index.html#d-res-halfpipe": {
    "hash": "77ff5164b758",
@@ -1387,8 +1467,8 @@
    "date": "2026-12-06"
   },
   "world-cup/alpine/index.html#d-res-alpine": {
-   "hash": "df8a7ddf907d",
-   "date": "2026-12-06"
+   "hash": "b2d82626f680",
+   "date": "2026-12-07"
   },
   "world-cup/snowboard-cross/index.html#d-res-snowboard-cross": {
    "hash": "77ff5164b758",
