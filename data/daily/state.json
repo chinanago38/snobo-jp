@@ -149,9 +149,9 @@
    "name": "野沢温泉スキー場",
    "pref": "長野県",
    "official": "https://nozawaski.com/",
-   "text": "🌟⛄野沢温泉スキー場2026年12月2日（水） OPEN決定⛄🌟",
+   "text": "2026年12月12日（土）～観光ゴンドラの営業を開始いたします",
    "kind": "公式の表示",
-   "since": "2026-12-01"
+   "since": "2026-12-08"
   },
   {
    "slug": "geto",
@@ -167,9 +167,9 @@
    "name": "ダイナランドスキー場",
    "pref": "岐阜県",
    "official": "https://www.dynaland.co.jp/",
-   "text": "2026年12月5日～ ダイナランドOPEN 情報",
+   "text": "ダイナランド好評営業中 幅広ゲレンデにパークアイテム４ヒットご用意",
    "kind": "公式の表示",
-   "since": "2026-12-05"
+   "since": "2026-12-08"
   },
   {
    "slug": "yakebitai",
@@ -1276,6 +1276,18 @@
  },
  "news": [
   {
+   "date": "2026-12-08",
+   "title": "野沢温泉スキー場の公式の営業案内が変わりました：2026年12月12日（土）～観光ゴンドラの営業を開始いたします",
+   "url": "https://nozawaski.com/",
+   "src": "野沢温泉スキー場"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "ダイナランドスキー場の公式の営業案内が変わりました：ダイナランド好評営業中 幅広ゲレンデにパークアイテム４ヒットご用意",
+   "url": "https://www.dynaland.co.jp/",
+   "src": "ダイナランドスキー場"
+  },
+  {
    "date": "2026-12-07",
    "title": "2026年12月6日のMylin（中国）のW杯 女子パラレル大回転の結果を載せました",
    "url": "/world-cup/alpine/",
@@ -1443,12 +1455,12 @@
    "date": "2026-12-07"
   },
   "index.html#d-resorts": {
-   "hash": "f74fa9dbf433",
-   "date": "2026-12-06"
+   "hash": "51505758770b",
+   "date": "2026-12-08"
   },
   "index.html#d-news": {
-   "hash": "a084fe537f94",
-   "date": "2026-12-07"
+   "hash": "72350538df8f",
+   "date": "2026-12-08"
   },
   "world-cup/index.html#d-res-all": {
    "hash": "22a0a4a6b263",
@@ -1495,20 +1507,20 @@
    "date": "2026-12-01"
   },
   "resorts/nagano/index.html#d-status": {
-   "hash": "103113a9b741",
-   "date": "2026-12-06"
+   "hash": "dd37d0376d39",
+   "date": "2026-12-08"
   },
   "resorts/west/index.html#d-status": {
-   "hash": "6c4da15c94f1",
-   "date": "2026-12-05"
+   "hash": "cf72a6d6c56a",
+   "date": "2026-12-08"
   },
   "resorts/index.html#d-status": {
-   "hash": "63d813f103fb",
-   "date": "2026-12-06"
+   "hash": "22b61cbbf57b",
+   "date": "2026-12-08"
   },
   "parks/index.html#d-status": {
-   "hash": "63d813f103fb",
-   "date": "2026-12-06"
+   "hash": "22b61cbbf57b",
+   "date": "2026-12-08"
   }
  }
 }
