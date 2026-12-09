@@ -68,9 +68,9 @@
    "name": "ウイングヒルズ白鳥リゾート",
    "pref": "岐阜県",
    "official": "https://winghills.net/",
-   "text": "2026年12月11日（金）OPENオープニング期間は駐車場無料",
+   "text": "オープン日変更のお知らせ 2026年12月18日（金）に延期",
    "kind": "公式の表示",
-   "since": "2026-12-01"
+   "since": "2026-12-09"
   },
   {
    "slug": "naeba",
@@ -1276,6 +1276,12 @@
  },
  "news": [
   {
+   "date": "2026-12-09",
+   "title": "ウイングヒルズ白鳥リゾートの公式の営業案内が変わりました：オープン日変更のお知らせ 2026年12月18日（金）に延期",
+   "url": "https://winghills.net/",
+   "src": "ウイングヒルズ白鳥リゾート"
+  },
+  {
    "date": "2026-12-08",
    "title": "野沢温泉スキー場の公式の営業案内が変わりました：2026年12月12日（土）～観光ゴンドラの営業を開始いたします",
    "url": "https://nozawaski.com/",
@@ -1447,20 +1453,20 @@
  "log": [],
  "changed": {
   "index.html#d-week": {
-   "hash": "c9afab4bb17a",
-   "date": "2026-12-07"
+   "hash": "c665b4267f5e",
+   "date": "2026-12-09"
   },
   "index.html#d-latest": {
    "hash": "32420560790c",
    "date": "2026-12-07"
   },
   "index.html#d-resorts": {
-   "hash": "51505758770b",
-   "date": "2026-12-08"
+   "hash": "2d458812a035",
+   "date": "2026-12-09"
   },
   "index.html#d-news": {
-   "hash": "72350538df8f",
-   "date": "2026-12-08"
+   "hash": "97e5713c7730",
+   "date": "2026-12-09"
   },
   "world-cup/index.html#d-res-all": {
    "hash": "22a0a4a6b263",
@@ -1511,16 +1517,16 @@
    "date": "2026-12-08"
   },
   "resorts/west/index.html#d-status": {
-   "hash": "cf72a6d6c56a",
-   "date": "2026-12-08"
+   "hash": "f651cebd6493",
+   "date": "2026-12-09"
   },
   "resorts/index.html#d-status": {
-   "hash": "22b61cbbf57b",
-   "date": "2026-12-08"
+   "hash": "564961f27781",
+   "date": "2026-12-09"
   },
   "parks/index.html#d-status": {
-   "hash": "22b61cbbf57b",
-   "date": "2026-12-08"
+   "hash": "564961f27781",
+   "date": "2026-12-09"
   }
  }
 }
