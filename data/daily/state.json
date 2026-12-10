@@ -23,9 +23,9 @@
    "name": "札幌国際スキー場",
    "pref": "北海道",
    "official": "https://www.sapporo-kokusai.jp/",
-   "text": "絶賛オープン中",
+   "text": "パウダースノーで営業中",
    "kind": "公式の表示",
-   "since": "2026-11-28"
+   "since": "2026-12-10"
   },
   {
    "slug": "furano",
@@ -122,9 +122,9 @@
    "name": "たんばらスキーパーク（スキー場）",
    "pref": "群馬県",
    "official": "https://www.tambara.co.jp/winter/",
-   "text": "2026年11月28日・29日の営業内容を公式が案内",
-   "kind": "編集部の確認",
-   "since": "2026-11-28"
+   "text": "【重要】2026年12月11日（金）からの営業一時休止（クローズ）について",
+   "kind": "公式の表示",
+   "since": "2026-12-10"
   },
   {
    "slug": "ishiuchi",
@@ -167,9 +167,9 @@
    "name": "ダイナランドスキー場",
    "pref": "岐阜県",
    "official": "https://www.dynaland.co.jp/",
-   "text": "ダイナランド好評営業中 幅広ゲレンデにパークアイテム４ヒットご用意",
+   "text": "ダイナランド好評営業中 オープニングキャンペーン実施中【駐車場無料 2026年12月11日（金）まで】【リフト券割引 2026年12月13日（日）まで】",
    "kind": "公式の表示",
-   "since": "2026-12-08"
+   "since": "2026-12-10"
   },
   {
    "slug": "yakebitai",
@@ -295,6 +295,21 @@
    "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=SB&eventid=62866&seasoncode=2027"
   },
   {
+   "id": "62815",
+   "start": "2026-12-10",
+   "end": "2026-12-13",
+   "place": "Cervinia",
+   "cat": [
+    "WC"
+   ],
+   "disc": [
+    "SBX"
+   ],
+   "nation": "ITA",
+   "cancelled": false,
+   "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=SB&eventid=62815&seasoncode=2027"
+  },
+  {
    "id": "62867",
    "start": "2026-12-10",
    "end": "2026-12-13",
@@ -308,21 +323,6 @@
    "nation": "USA",
    "cancelled": false,
    "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=SB&eventid=62867&seasoncode=2027"
-  },
-  {
-   "id": "62815",
-   "start": "2026-12-11",
-   "end": "2026-12-13",
-   "place": "Cervinia",
-   "cat": [
-    "WC"
-   ],
-   "disc": [
-    "SBX"
-   ],
-   "nation": "ITA",
-   "cancelled": false,
-   "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=SB&eventid=62815&seasoncode=2027"
   },
   {
    "id": "62758",
@@ -1276,6 +1276,18 @@
  },
  "news": [
   {
+   "date": "2026-12-10",
+   "title": "札幌国際スキー場の公式の営業案内が変わりました：パウダースノーで営業中",
+   "url": "https://www.sapporo-kokusai.jp/",
+   "src": "札幌国際スキー場"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "ダイナランドスキー場の公式の営業案内が変わりました：ダイナランド好評営業中 オープニングキャンペーン実施中【駐車場無料 2026年12月11日（金）まで】【リフト券割引 2026年12月13日（日）まで】",
+   "url": "https://www.dynaland.co.jp/",
+   "src": "ダイナランドスキー場"
+  },
+  {
    "date": "2026-12-09",
    "title": "ウイングヒルズ白鳥リゾートの公式の営業案内が変わりました：オープン日変更のお知らせ 2026年12月18日（金）に延期",
    "url": "https://winghills.net/",
@@ -1442,31 +1454,25 @@
    "title": "2026年11月28日のスノールーイー（中国）のW杯 女子パラレル大回転の結果を載せました",
    "url": "/world-cup/alpine/",
    "src": "FIS"
-  },
-  {
-   "date": "2026-11-28",
-   "title": "2026年11月28日のスノールーイー（中国）のW杯 男子パラレル大回転の結果を載せました",
-   "url": "/world-cup/alpine/",
-   "src": "FIS"
   }
  ],
  "log": [],
  "changed": {
   "index.html#d-week": {
-   "hash": "c665b4267f5e",
-   "date": "2026-12-09"
+   "hash": "9ce3bd53f1a0",
+   "date": "2026-12-10"
   },
   "index.html#d-latest": {
    "hash": "32420560790c",
    "date": "2026-12-07"
   },
   "index.html#d-resorts": {
-   "hash": "2d458812a035",
-   "date": "2026-12-09"
+   "hash": "803db66c43f6",
+   "date": "2026-12-10"
   },
   "index.html#d-news": {
-   "hash": "97e5713c7730",
-   "date": "2026-12-09"
+   "hash": "a6ce10c06540",
+   "date": "2026-12-10"
   },
   "world-cup/index.html#d-res-all": {
    "hash": "22a0a4a6b263",
@@ -1497,16 +1503,16 @@
    "date": "2026-12-06"
   },
   "resorts/hokkaido/index.html#d-status": {
-   "hash": "d6ce12a718ed",
-   "date": "2026-12-04"
+   "hash": "97aaabacf465",
+   "date": "2026-12-10"
   },
   "resorts/tohoku/index.html#d-status": {
    "hash": "3f5a114e3d7b",
    "date": "2026-11-28"
   },
   "resorts/kanto/index.html#d-status": {
-   "hash": "8a8eeedda783",
-   "date": "2026-11-28"
+   "hash": "9c0b6f70fd5a",
+   "date": "2026-12-10"
   },
   "resorts/niigata/index.html#d-status": {
    "hash": "c825934d0c3c",
@@ -1517,16 +1523,16 @@
    "date": "2026-12-08"
   },
   "resorts/west/index.html#d-status": {
-   "hash": "f651cebd6493",
-   "date": "2026-12-09"
+   "hash": "621fddc90370",
+   "date": "2026-12-10"
   },
   "resorts/index.html#d-status": {
-   "hash": "564961f27781",
-   "date": "2026-12-09"
+   "hash": "6959c36108cb",
+   "date": "2026-12-10"
   },
   "parks/index.html#d-status": {
-   "hash": "564961f27781",
-   "date": "2026-12-09"
+   "hash": "6959c36108cb",
+   "date": "2026-12-10"
   }
  }
 }
