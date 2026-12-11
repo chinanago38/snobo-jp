@@ -86,9 +86,9 @@
    "name": "白馬八方尾根スキー場",
    "pref": "長野県",
    "official": "https://www.happo-one.jp/",
-   "text": "2026年12月5日 【本日スキー場終日クローズのお知らせ】2026年12月6日（日）",
+   "text": "2026年12月11日 【営業情報】スキー場営業再開延期のお知らせ",
    "kind": "公式の表示",
-   "since": "2026-12-06"
+   "since": "2026-12-11"
   },
   {
    "slug": "appi",
@@ -131,9 +131,9 @@
    "name": "石打丸山スキー場",
    "pref": "新潟県",
    "official": "https://ishiuchi.or.jp/winter/",
-   "text": "石打丸山スキー場の冬季営業は2026年12月18日（金）OPENを予定しております。",
+   "text": "26-27シーズンの石打丸山スキー場オープン延期のお知らせ",
    "kind": "公式の表示",
-   "since": "2026-11-28"
+   "since": "2026-12-11"
   },
   {
    "slug": "hunter",
@@ -158,9 +158,9 @@
    "name": "夏油高原スキー場",
    "pref": "岩手県",
    "official": "https://www.getokogen.com/winter/",
-   "text": "2026年11月28日（土）にスキーシーズン開幕",
+   "text": "スキー場営業の休止継続と温泉営業開始延期のお知らせ",
    "kind": "公式の表示",
-   "since": "2026-11-28"
+   "since": "2026-12-11"
   },
   {
    "slug": "dynaland",
@@ -1131,6 +1131,104 @@
     }
    ]
   },
+  "25540": {
+   "id": "25540",
+   "date": "2026-12-11",
+   "title": "review Halfpipe Halfpipe",
+   "cat": "WC",
+   "gender": "W",
+   "final": true,
+   "place": "Secret Garden",
+   "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=SB&raceid=25540",
+   "kind": "Women's Halfpipe",
+   "rows": [
+    {
+     "rank": 1,
+     "name": "ZHOU yizhu",
+     "nation": "CHN",
+     "score": "91.25"
+    },
+    {
+     "rank": 2,
+     "name": "KUDO Rise",
+     "nation": "JPN",
+     "score": "73.50"
+    },
+    {
+     "rank": 3,
+     "name": "WU Shaotong",
+     "nation": "CHN",
+     "score": "65.50"
+    },
+    {
+     "rank": 10,
+     "name": "ONO Mitsuki",
+     "nation": "JPN",
+     "score": "29.25"
+    },
+    {
+     "rank": 11,
+     "name": "SHIMIZU Sara",
+     "nation": "JPN",
+     "score": "27.75"
+    },
+    {
+     "rank": 21,
+     "name": "OHASHI Sorana",
+     "nation": "JPN",
+     "score": "28.00"
+    }
+   ]
+  },
+  "25541": {
+   "id": "25541",
+   "date": "2026-12-11",
+   "title": "review Halfpipe Halfpipe",
+   "cat": "WC",
+   "gender": "M",
+   "final": true,
+   "place": "Secret Garden",
+   "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=SB&raceid=25541",
+   "kind": "Men's Halfpipe",
+   "rows": [
+    {
+     "rank": 1,
+     "name": "YAMADA Ryusei",
+     "nation": "JPN",
+     "score": "90.00"
+    },
+    {
+     "rank": 2,
+     "name": "HIRANO Ruka",
+     "nation": "JPN",
+     "score": "88.50"
+    },
+    {
+     "rank": 3,
+     "name": "HABLUETZEL David",
+     "nation": "SUI",
+     "score": "69.25"
+    },
+    {
+     "rank": 4,
+     "name": "MURAKAMI Konosuke",
+     "nation": "JPN",
+     "score": "66.50"
+    },
+    {
+     "rank": 5,
+     "name": "SHIGENO Shuichiro",
+     "nation": "JPN",
+     "score": "59.00"
+    },
+    {
+     "rank": 12,
+     "name": "TOTSUKA Yuto",
+     "nation": "JPN",
+     "score": "199.70"
+    }
+   ]
+  },
   "25592": {
    "id": "25592",
    "date": "2026-12-06",
@@ -1275,6 +1373,36 @@
   }
  },
  "news": [
+  {
+   "date": "2026-12-11",
+   "title": "2026年12月11日のシークレットガーデン（中国）のW杯 男子ハーフパイプの結果を載せました",
+   "url": "/world-cup/halfpipe/",
+   "src": "FIS"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "2026年12月11日のシークレットガーデン（中国）のW杯 女子ハーフパイプの結果を載せました",
+   "url": "/world-cup/halfpipe/",
+   "src": "FIS"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "白馬八方尾根スキー場の公式の営業案内が変わりました：2026年12月11日 【営業情報】スキー場営業再開延期のお知らせ",
+   "url": "https://www.happo-one.jp/",
+   "src": "白馬八方尾根スキー場"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "石打丸山スキー場の公式の営業案内が変わりました：26-27シーズンの石打丸山スキー場オープン延期のお知らせ",
+   "url": "https://ishiuchi.or.jp/winter/",
+   "src": "石打丸山スキー場"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "夏油高原スキー場の公式の営業案内が変わりました：スキー場営業の休止継続と温泉営業開始延期のお知らせ",
+   "url": "https://www.getokogen.com/winter/",
+   "src": "夏油高原スキー場"
+  },
   {
    "date": "2026-12-10",
    "title": "札幌国際スキー場の公式の営業案内が変わりました：パウダースノーで営業中",
@@ -1424,36 +1552,6 @@
    "title": "2026年11月28日のインスブルック（オーストリア）のW杯 男子ビッグエアの結果を載せました",
    "url": "/world-cup/big-air/",
    "src": "FIS"
-  },
-  {
-   "date": "2026-11-29",
-   "title": "2026年11月28日のインスブルック（オーストリア）のW杯 女子ビッグエアの結果を載せました",
-   "url": "/world-cup/big-air/",
-   "src": "FIS"
-  },
-  {
-   "date": "2026-11-29",
-   "title": "富良野スキー場の公式の営業案内が変わりました：2026-2027シーズン 2026年11月28日（土）より営業中",
-   "url": "https://www.princehotels.co.jp/ski/furano/winter/",
-   "src": "富良野スキー場"
-  },
-  {
-   "date": "2026-11-28",
-   "title": "札幌国際スキー場の公式の営業案内が変わりました：絶賛オープン中",
-   "url": "https://www.sapporo-kokusai.jp/",
-   "src": "札幌国際スキー場"
-  },
-  {
-   "date": "2026-11-28",
-   "title": "夏油高原スキー場の公式の営業案内が変わりました：2026年11月28日（土）にスキーシーズン開幕",
-   "url": "https://www.getokogen.com/winter/",
-   "src": "夏油高原スキー場"
-  },
-  {
-   "date": "2026-11-28",
-   "title": "2026年11月28日のスノールーイー（中国）のW杯 女子パラレル大回転の結果を載せました",
-   "url": "/world-cup/alpine/",
-   "src": "FIS"
   }
  ],
  "log": [],
@@ -1463,24 +1561,24 @@
    "date": "2026-12-10"
   },
   "index.html#d-latest": {
-   "hash": "32420560790c",
-   "date": "2026-12-07"
+   "hash": "795696993c30",
+   "date": "2026-12-11"
   },
   "index.html#d-resorts": {
-   "hash": "803db66c43f6",
-   "date": "2026-12-10"
+   "hash": "fcfb91d9e2d5",
+   "date": "2026-12-11"
   },
   "index.html#d-news": {
-   "hash": "a6ce10c06540",
-   "date": "2026-12-10"
+   "hash": "55472ab13deb",
+   "date": "2026-12-11"
   },
   "world-cup/index.html#d-res-all": {
-   "hash": "22a0a4a6b263",
-   "date": "2026-12-07"
+   "hash": "47f03b70e3b8",
+   "date": "2026-12-11"
   },
   "world-cup/halfpipe/index.html#d-res-halfpipe": {
-   "hash": "77ff5164b758",
-   "date": "2026-11-28"
+   "hash": "1355ab60d64d",
+   "date": "2026-12-11"
   },
   "world-cup/slopestyle/index.html#d-res-slopestyle": {
    "hash": "77ff5164b758",
@@ -1499,40 +1597,40 @@
    "date": "2026-11-28"
   },
   "japan-team/index.html#d-jpn": {
-   "hash": "b6446e2fdd06",
-   "date": "2026-12-06"
+   "hash": "cd31cdbcf2ee",
+   "date": "2026-12-11"
   },
   "resorts/hokkaido/index.html#d-status": {
    "hash": "97aaabacf465",
    "date": "2026-12-10"
   },
   "resorts/tohoku/index.html#d-status": {
-   "hash": "3f5a114e3d7b",
-   "date": "2026-11-28"
+   "hash": "77fdc243153a",
+   "date": "2026-12-11"
   },
   "resorts/kanto/index.html#d-status": {
    "hash": "9c0b6f70fd5a",
    "date": "2026-12-10"
   },
   "resorts/niigata/index.html#d-status": {
-   "hash": "c825934d0c3c",
-   "date": "2026-12-01"
+   "hash": "c63c659cd2be",
+   "date": "2026-12-11"
   },
   "resorts/nagano/index.html#d-status": {
-   "hash": "dd37d0376d39",
-   "date": "2026-12-08"
+   "hash": "9993fa0d4d83",
+   "date": "2026-12-11"
   },
   "resorts/west/index.html#d-status": {
    "hash": "621fddc90370",
    "date": "2026-12-10"
   },
   "resorts/index.html#d-status": {
-   "hash": "6959c36108cb",
-   "date": "2026-12-10"
+   "hash": "be0c171dcc3e",
+   "date": "2026-12-11"
   },
   "parks/index.html#d-status": {
-   "hash": "6959c36108cb",
-   "date": "2026-12-10"
+   "hash": "be0c171dcc3e",
+   "date": "2026-12-11"
   }
  }
 }
