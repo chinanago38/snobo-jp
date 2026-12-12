@@ -104,9 +104,9 @@
    "name": "ルスツリゾートスキー場",
    "pref": "北海道",
    "official": "https://rusutsu.com/winter-lift-tickets/",
-   "text": "2026年12月1日（火）より一部のコースにてスキー場営業中",
+   "text": "2026年12月13日（日）よりヘブンリーエリアの一部がオープン",
    "kind": "公式の表示",
-   "since": "2026-12-04"
+   "since": "2026-12-12"
   },
   {
    "slug": "gala",
@@ -1374,6 +1374,12 @@
  },
  "news": [
   {
+   "date": "2026-12-12",
+   "title": "ルスツリゾートスキー場の公式の営業案内が変わりました：2026年12月13日（日）よりヘブンリーエリアの一部がオープン",
+   "url": "https://rusutsu.com/winter-lift-tickets/",
+   "src": "ルスツリゾートスキー場"
+  },
+  {
    "date": "2026-12-11",
    "title": "2026年12月11日のシークレットガーデン（中国）のW杯 男子ハーフパイプの結果を載せました",
    "url": "/world-cup/halfpipe/",
@@ -1546,31 +1552,25 @@
    "title": "野沢温泉スキー場の公式の営業案内が変わりました：🌟⛄野沢温泉スキー場2026年12月2日（水） OPEN決定⛄🌟",
    "url": "https://nozawaski.com/",
    "src": "野沢温泉スキー場"
-  },
-  {
-   "date": "2026-11-29",
-   "title": "2026年11月28日のインスブルック（オーストリア）のW杯 男子ビッグエアの結果を載せました",
-   "url": "/world-cup/big-air/",
-   "src": "FIS"
   }
  ],
  "log": [],
  "changed": {
   "index.html#d-week": {
-   "hash": "9ce3bd53f1a0",
-   "date": "2026-12-10"
+   "hash": "8be41cac7a52",
+   "date": "2026-12-12"
   },
   "index.html#d-latest": {
    "hash": "795696993c30",
    "date": "2026-12-11"
   },
   "index.html#d-resorts": {
-   "hash": "fcfb91d9e2d5",
-   "date": "2026-12-11"
+   "hash": "b81e25eaf269",
+   "date": "2026-12-12"
   },
   "index.html#d-news": {
-   "hash": "55472ab13deb",
-   "date": "2026-12-11"
+   "hash": "09ed8b6a98e6",
+   "date": "2026-12-12"
   },
   "world-cup/index.html#d-res-all": {
    "hash": "47f03b70e3b8",
@@ -1601,8 +1601,8 @@
    "date": "2026-12-11"
   },
   "resorts/hokkaido/index.html#d-status": {
-   "hash": "97aaabacf465",
-   "date": "2026-12-10"
+   "hash": "372ea607f22e",
+   "date": "2026-12-12"
   },
   "resorts/tohoku/index.html#d-status": {
    "hash": "77fdc243153a",
@@ -1625,12 +1625,12 @@
    "date": "2026-12-10"
   },
   "resorts/index.html#d-status": {
-   "hash": "be0c171dcc3e",
-   "date": "2026-12-11"
+   "hash": "e3d297e91e8a",
+   "date": "2026-12-12"
   },
   "parks/index.html#d-status": {
-   "hash": "be0c171dcc3e",
-   "date": "2026-12-11"
+   "hash": "e3d297e91e8a",
+   "date": "2026-12-12"
   }
  }
 }
