@@ -947,6 +947,74 @@
     }
    ]
   },
+  "25491": {
+   "id": "25491",
+   "date": "2026-12-12",
+   "title": "review Snowboard Cross Snowboard Cross",
+   "cat": "WC",
+   "gender": "W",
+   "final": true,
+   "place": "Cervinia",
+   "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=SB&raceid=25491",
+   "kind": "Women's Snowboard Cross",
+   "rows": [
+    {
+     "rank": 1,
+     "name": "BAFF Josie",
+     "nation": "AUS",
+     "score": ""
+    },
+    {
+     "rank": 2,
+     "name": "CASTA Lea",
+     "nation": "FRA",
+     "score": ""
+    },
+    {
+     "rank": 3,
+     "name": "CAIOLO SERRA Fiona",
+     "nation": "FRA",
+     "score": ""
+    }
+   ]
+  },
+  "25492": {
+   "id": "25492",
+   "date": "2026-12-12",
+   "title": "review Snowboard Cross Snowboard Cross",
+   "cat": "WC",
+   "gender": "M",
+   "final": true,
+   "place": "Cervinia",
+   "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=SB&raceid=25492",
+   "kind": "Men's Snowboard Cross",
+   "rows": [
+    {
+     "rank": 1,
+     "name": "CHOLLET Aidan",
+     "nation": "FRA",
+     "score": ""
+    },
+    {
+     "rank": 2,
+     "name": "HAEMMERLE Alessandro",
+     "nation": "AUT",
+     "score": ""
+    },
+    {
+     "rank": 3,
+     "name": "CHOLLET Jonas",
+     "nation": "FRA",
+     "score": ""
+    },
+    {
+     "rank": 24,
+     "name": "SAKURAI Kota",
+     "nation": "JPN",
+     "score": ""
+    }
+   ]
+  },
   "25532": {
    "id": "25532",
    "date": "2026-11-28",
@@ -1370,9 +1438,107 @@
      "score": ""
     }
    ]
+  },
+  "25596": {
+   "id": "25596",
+   "date": "2026-12-12",
+   "title": "review Parallel Giant Slalom Parallel Giant Slalom",
+   "cat": "WC",
+   "gender": "W",
+   "final": true,
+   "place": "Cortina d'Ampezzo",
+   "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=SB&raceid=25596",
+   "kind": "Women's Parallel Giant Slalom",
+   "rows": [
+    {
+     "rank": 1,
+     "name": "NADYRSHINA Sofiya",
+     "nation": "AIN",
+     "score": ""
+    },
+    {
+     "rank": 2,
+     "name": "MADEROVA Zuzana",
+     "nation": "CZE",
+     "score": ""
+    },
+    {
+     "rank": 3,
+     "name": "CAFFONT Elisa",
+     "nation": "ITA",
+     "score": ""
+    },
+    {
+     "rank": 12,
+     "name": "MIKI Tsubaki",
+     "nation": "JPN",
+     "score": ""
+    },
+    {
+     "rank": 28,
+     "name": "OSHIMA Hinano",
+     "nation": "JPN",
+     "score": ""
+    }
+   ]
+  },
+  "25597": {
+   "id": "25597",
+   "date": "2026-12-12",
+   "title": "review Parallel Giant Slalom Parallel Giant Slalom",
+   "cat": "WC",
+   "gender": "M",
+   "final": true,
+   "place": "Cortina d'Ampezzo",
+   "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=SB&raceid=25597",
+   "kind": "Men's Parallel Giant Slalom",
+   "rows": [
+    {
+     "rank": 1,
+     "name": "LEE Sangho",
+     "nation": "KOR",
+     "score": ""
+    },
+    {
+     "rank": 2,
+     "name": "MASTNAK Tim",
+     "nation": "SLO",
+     "score": ""
+    },
+    {
+     "rank": 3,
+     "name": "MARCH Aaron",
+     "nation": "ITA",
+     "score": ""
+    }
+   ]
   }
  },
  "news": [
+  {
+   "date": "2026-12-13",
+   "title": "2026年12月12日のチェルビニア（イタリア）のW杯 女子スノーボードクロスの結果を載せました",
+   "url": "/world-cup/snowboard-cross/",
+   "src": "FIS"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "2026年12月12日のチェルビニア（イタリア）のW杯 男子スノーボードクロスの結果を載せました",
+   "url": "/world-cup/snowboard-cross/",
+   "src": "FIS"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "2026年12月12日のコルティナ・ダンペッツォ（イタリア）のW杯 女子パラレル大回転の結果を載せました",
+   "url": "/world-cup/alpine/",
+   "src": "FIS"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "2026年12月12日のコルティナ・ダンペッツォ（イタリア）のW杯 男子パラレル大回転の結果を載せました",
+   "url": "/world-cup/alpine/",
+   "src": "FIS"
+  },
   {
    "date": "2026-12-12",
    "title": "ルスツリゾートスキー場の公式の営業案内が変わりました：2026年12月13日（日）よりヘブンリーエリアの一部がオープン",
@@ -1528,53 +1694,29 @@
    "title": "志賀高原 焼額山スキー場の公式の営業案内が変わりました：2026年12月4日（金）プレオープン決定",
    "url": "https://www.princehotels.co.jp/ski/shiga/winter/",
    "src": "志賀高原 焼額山スキー場"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "かぐらスキー場の公式の営業案内が変わりました：【2026-2027】かぐらスキー場 2026年12月2日（水）よりオープンのご案内",
-   "url": "https://www.princehotels.co.jp/ski/kagura/winter/",
-   "src": "かぐらスキー場"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "ウイングヒルズ白鳥リゾートの公式の営業案内が変わりました：2026年12月11日（金）OPENオープニング期間は駐車場無料",
-   "url": "https://winghills.net/",
-   "src": "ウイングヒルズ白鳥リゾート"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "ルスツリゾートスキー場の公式の営業案内が変わりました：2026年12月1日（火）より一部のコースにてスキー場OPEN決定",
-   "url": "https://rusutsu.com/winter-lift-tickets/",
-   "src": "ルスツリゾートスキー場"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "野沢温泉スキー場の公式の営業案内が変わりました：🌟⛄野沢温泉スキー場2026年12月2日（水） OPEN決定⛄🌟",
-   "url": "https://nozawaski.com/",
-   "src": "野沢温泉スキー場"
   }
  ],
  "log": [],
  "changed": {
   "index.html#d-week": {
-   "hash": "8be41cac7a52",
-   "date": "2026-12-12"
+   "hash": "fd0e3fee0e6a",
+   "date": "2026-12-13"
   },
   "index.html#d-latest": {
-   "hash": "795696993c30",
-   "date": "2026-12-11"
+   "hash": "ffd247b3d800",
+   "date": "2026-12-13"
   },
   "index.html#d-resorts": {
    "hash": "b81e25eaf269",
    "date": "2026-12-12"
   },
   "index.html#d-news": {
-   "hash": "09ed8b6a98e6",
-   "date": "2026-12-12"
+   "hash": "1fe295a3a093",
+   "date": "2026-12-13"
   },
   "world-cup/index.html#d-res-all": {
-   "hash": "47f03b70e3b8",
-   "date": "2026-12-11"
+   "hash": "1dc21f58babc",
+   "date": "2026-12-13"
   },
   "world-cup/halfpipe/index.html#d-res-halfpipe": {
    "hash": "1355ab60d64d",
@@ -1589,12 +1731,12 @@
    "date": "2026-12-06"
   },
   "world-cup/alpine/index.html#d-res-alpine": {
-   "hash": "b2d82626f680",
-   "date": "2026-12-07"
+   "hash": "039df29fd062",
+   "date": "2026-12-13"
   },
   "world-cup/snowboard-cross/index.html#d-res-snowboard-cross": {
-   "hash": "77ff5164b758",
-   "date": "2026-11-28"
+   "hash": "3b7811d3347a",
+   "date": "2026-12-13"
   },
   "japan-team/index.html#d-jpn": {
    "hash": "cd31cdbcf2ee",
