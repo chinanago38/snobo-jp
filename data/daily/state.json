@@ -1015,6 +1015,37 @@
     }
    ]
   },
+  "25493": {
+   "id": "25493",
+   "date": "2026-12-13",
+   "title": "review Snowboard Cross Snowboard Cross",
+   "cat": "WC",
+   "gender": "W",
+   "final": true,
+   "place": "Cervinia",
+   "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=SB&raceid=25493",
+   "kind": "Women's Snowboard Cross",
+   "rows": [
+    {
+     "rank": 1,
+     "name": "NIRANI-PEREIRA Julia",
+     "nation": "FRA",
+     "score": ""
+    },
+    {
+     "rank": 2,
+     "name": "ADAMCZYKOVA Eva",
+     "nation": "CZE",
+     "score": ""
+    },
+    {
+     "rank": 3,
+     "name": "MOIOLI Michela",
+     "nation": "ITA",
+     "score": ""
+    }
+   ]
+  },
   "25532": {
    "id": "25532",
    "date": "2026-11-28",
@@ -1297,6 +1328,104 @@
     }
    ]
   },
+  "25544": {
+   "id": "25544",
+   "date": "2026-12-13",
+   "title": "review Slopestyle Slopestyle",
+   "cat": "WC",
+   "gender": "W",
+   "final": true,
+   "place": "Breckenridge",
+   "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=SB&raceid=25544",
+   "kind": "Women's Slopestyle",
+   "rows": [
+    {
+     "rank": 1,
+     "name": "MURASE Kokomo",
+     "nation": "JPN",
+     "score": "76.90"
+    },
+    {
+     "rank": 2,
+     "name": "FUKADA Mari",
+     "nation": "JPN",
+     "score": "69.68"
+    },
+    {
+     "rank": 3,
+     "name": "BURRI Ariane",
+     "nation": "SUI",
+     "score": "69.36"
+    },
+    {
+     "rank": 8,
+     "name": "SUZUKI Momo",
+     "nation": "JPN",
+     "score": "39.81"
+    }
+   ]
+  },
+  "25545": {
+   "id": "25545",
+   "date": "2026-12-13",
+   "title": "review Slopestyle Slopestyle",
+   "cat": "WC",
+   "gender": "M",
+   "final": true,
+   "place": "Breckenridge",
+   "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=SB&raceid=25545",
+   "kind": "Men's Slopestyle",
+   "rows": [
+    {
+     "rank": 1,
+     "name": "KIRKHUS Oyvind",
+     "nation": "NOR",
+     "score": "83.93"
+    },
+    {
+     "rank": 2,
+     "name": "MATTEOLI Ian",
+     "nation": "ITA",
+     "score": "73.76"
+    },
+    {
+     "rank": 3,
+     "name": "HASLER Jonas",
+     "nation": "SUI",
+     "score": "70.23"
+    },
+    {
+     "rank": 5,
+     "name": "OGIWARA Hiroto",
+     "nation": "JPN",
+     "score": "63.91"
+    },
+    {
+     "rank": 7,
+     "name": "HASEGAWA Taiga",
+     "nation": "JPN",
+     "score": "60.05"
+    },
+    {
+     "rank": 13,
+     "name": "KITAYAMA Hakuto",
+     "nation": "JPN",
+     "score": "35.31"
+    },
+    {
+     "rank": 15,
+     "name": "MIYAMURA Yuto",
+     "nation": "JPN",
+     "score": "59.26"
+    },
+    {
+     "rank": 20,
+     "name": "WATANABE Hiromu",
+     "nation": "JPN",
+     "score": "50.20"
+    }
+   ]
+  },
   "25592": {
    "id": "25592",
    "date": "2026-12-06",
@@ -1512,9 +1641,64 @@
      "score": ""
     }
    ]
+  },
+  "26251": {
+   "id": "26251",
+   "date": "2026-12-13",
+   "title": "review Snowboard Cross Snowboard Cross",
+   "cat": "WC",
+   "gender": "M",
+   "final": true,
+   "place": "Cervinia",
+   "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=SB&raceid=26251",
+   "kind": "Men's Snowboard Cross",
+   "rows": [
+    {
+     "rank": 1,
+     "name": "NOERL Martin",
+     "nation": "GER",
+     "score": ""
+    },
+    {
+     "rank": 2,
+     "name": "GRONDIN Eliot",
+     "nation": "CAN",
+     "score": ""
+    },
+    {
+     "rank": 3,
+     "name": "LAMBERT Adam",
+     "nation": "AUS",
+     "score": ""
+    }
+   ]
   }
  },
  "news": [
+  {
+   "date": "2026-12-14",
+   "title": "2026年12月13日のチェルビニア（イタリア）のW杯 女子スノーボードクロスの結果を載せました",
+   "url": "/world-cup/snowboard-cross/",
+   "src": "FIS"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "2026年12月13日のチェルビニア（イタリア）のW杯 男子スノーボードクロスの結果を載せました",
+   "url": "/world-cup/snowboard-cross/",
+   "src": "FIS"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "2026年12月13日のブリッケンリッジ（アメリカ）のW杯 男子スロープスタイルの結果を載せました",
+   "url": "/world-cup/slopestyle/",
+   "src": "FIS"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "2026年12月13日のブリッケンリッジ（アメリカ）のW杯 女子スロープスタイルの結果を載せました",
+   "url": "/world-cup/slopestyle/",
+   "src": "FIS"
+  },
   {
    "date": "2026-12-13",
    "title": "2026年12月12日のチェルビニア（イタリア）のW杯 女子スノーボードクロスの結果を載せました",
@@ -1670,61 +1854,37 @@
    "title": "志賀高原 焼額山スキー場の公式の営業案内が変わりました：2026年12月4日（金）プレオープン",
    "url": "https://www.princehotels.co.jp/ski/shiga/winter/",
    "src": "志賀高原 焼額山スキー場"
-  },
-  {
-   "date": "2026-12-04",
-   "title": "ニセコ東急 グラン・ヒラフの公式の営業案内が変わりました：【2026年12月12日営業開始】ニセコの朝は、「sanshoku」のおにぎりから。",
-   "url": "https://www.grand-hirafu.jp/",
-   "src": "ニセコ東急 グラン・ヒラフ"
-  },
-  {
-   "date": "2026-12-04",
-   "title": "ルスツリゾートスキー場の公式の営業案内が変わりました：2026年12月1日（火）より一部のコースにてスキー場営業中",
-   "url": "https://rusutsu.com/winter-lift-tickets/",
-   "src": "ルスツリゾートスキー場"
-  },
-  {
-   "date": "2026-12-04",
-   "title": "ダイナランドスキー場の公式の営業案内が変わりました：2026-27 シーズンのグランドオープンは 2026年12月5日（土）です 幅広ゲレンデにパークアイテム４ヒットご用意",
-   "url": "https://www.dynaland.co.jp/",
-   "src": "ダイナランドスキー場"
-  },
-  {
-   "date": "2026-12-03",
-   "title": "志賀高原 焼額山スキー場の公式の営業案内が変わりました：2026年12月4日（金）プレオープン決定",
-   "url": "https://www.princehotels.co.jp/ski/shiga/winter/",
-   "src": "志賀高原 焼額山スキー場"
   }
  ],
  "log": [],
  "changed": {
   "index.html#d-week": {
-   "hash": "fd0e3fee0e6a",
-   "date": "2026-12-13"
+   "hash": "80761f0b75b5",
+   "date": "2026-12-14"
   },
   "index.html#d-latest": {
-   "hash": "ffd247b3d800",
-   "date": "2026-12-13"
+   "hash": "d71451e19fcb",
+   "date": "2026-12-14"
   },
   "index.html#d-resorts": {
    "hash": "b81e25eaf269",
    "date": "2026-12-12"
   },
   "index.html#d-news": {
-   "hash": "1fe295a3a093",
-   "date": "2026-12-13"
+   "hash": "3606b8d53d08",
+   "date": "2026-12-14"
   },
   "world-cup/index.html#d-res-all": {
-   "hash": "1dc21f58babc",
-   "date": "2026-12-13"
+   "hash": "ddcfede4522e",
+   "date": "2026-12-14"
   },
   "world-cup/halfpipe/index.html#d-res-halfpipe": {
    "hash": "1355ab60d64d",
    "date": "2026-12-11"
   },
   "world-cup/slopestyle/index.html#d-res-slopestyle": {
-   "hash": "77ff5164b758",
-   "date": "2026-11-28"
+   "hash": "25f8228a9f53",
+   "date": "2026-12-14"
   },
   "world-cup/big-air/index.html#d-res-big-air": {
    "hash": "6645a76f7c78",
@@ -1735,12 +1895,12 @@
    "date": "2026-12-13"
   },
   "world-cup/snowboard-cross/index.html#d-res-snowboard-cross": {
-   "hash": "3b7811d3347a",
-   "date": "2026-12-13"
+   "hash": "8ac7a8ef73fa",
+   "date": "2026-12-14"
   },
   "japan-team/index.html#d-jpn": {
-   "hash": "cd31cdbcf2ee",
-   "date": "2026-12-11"
+   "hash": "b2799de85e9d",
+   "date": "2026-12-14"
   },
   "resorts/hokkaido/index.html#d-status": {
    "hash": "372ea607f22e",
