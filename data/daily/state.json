@@ -77,9 +77,9 @@
    "name": "苗場スキー場",
    "pref": "新潟県",
    "official": "https://www.princehotels.co.jp/ski/naeba/winter/",
-   "text": "2026年12月18日から（公式の営業期間）",
-   "kind": "編集部の確認",
-   "since": "2026-11-28"
+   "text": "【2026年12月16日更新】まとまった降雪が無くゲレンデを安全に滑走することが不可能なため、2026年12月18日（金）のスキー場オープンは延期とさせていただきます。",
+   "kind": "公式の表示",
+   "since": "2026-12-16"
   },
   {
    "slug": "happo",
@@ -122,9 +122,9 @@
    "name": "たんばらスキーパーク（スキー場）",
    "pref": "群馬県",
    "official": "https://www.tambara.co.jp/winter/",
-   "text": "【重要】2026年12月11日（金）からの営業一時休止（クローズ）について",
+   "text": "【営業再開】2026年12月17日（木）より再オープン決定",
    "kind": "公式の表示",
-   "since": "2026-12-10"
+   "since": "2026-12-16"
   },
   {
    "slug": "ishiuchi",
@@ -149,9 +149,9 @@
    "name": "野沢温泉スキー場",
    "pref": "長野県",
    "official": "https://nozawaski.com/",
-   "text": "2026年12月12日（土）～観光ゴンドラの営業を開始いたします",
+   "text": "2026年12月12日（土）～ゲレンデオープンまでの間、観光ゴンドラの営業をいたします。",
    "kind": "公式の表示",
-   "since": "2026-12-08"
+   "since": "2026-12-16"
   },
   {
    "slug": "geto",
@@ -1676,6 +1676,18 @@
  },
  "news": [
   {
+   "date": "2026-12-16",
+   "title": "たんばらスキーパーク（スキー場）の公式の営業案内が変わりました：【営業再開】2026年12月17日（木）より再オープン決定",
+   "url": "https://www.tambara.co.jp/winter/",
+   "src": "たんばらスキーパーク（スキー場）"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "野沢温泉スキー場の公式の営業案内が変わりました：2026年12月12日（土）～ゲレンデオープンまでの間、観光ゴンドラの営業をいたします。",
+   "url": "https://nozawaski.com/",
+   "src": "野沢温泉スキー場"
+  },
+  {
    "date": "2026-12-14",
    "title": "2026年12月13日のチェルビニア（イタリア）のW杯 女子スノーボードクロスの結果を載せました",
    "url": "/world-cup/snowboard-cross/",
@@ -1842,18 +1854,6 @@
    "title": "白馬八方尾根スキー場の公式の営業案内が変わりました：2026年12月5日 【運行情報】上部リフト営業開始のお知らせ",
    "url": "https://www.happo-one.jp/",
    "src": "白馬八方尾根スキー場"
-  },
-  {
-   "date": "2026-12-05",
-   "title": "ダイナランドスキー場の公式の営業案内が変わりました：2026年12月5日～ ダイナランドOPEN 情報",
-   "url": "https://www.dynaland.co.jp/",
-   "src": "ダイナランドスキー場"
-  },
-  {
-   "date": "2026-12-05",
-   "title": "志賀高原 焼額山スキー場の公式の営業案内が変わりました：2026年12月4日（金）プレオープン",
-   "url": "https://www.princehotels.co.jp/ski/shiga/winter/",
-   "src": "志賀高原 焼額山スキー場"
   }
  ],
  "log": [],
@@ -1867,12 +1867,12 @@
    "date": "2026-12-14"
   },
   "index.html#d-resorts": {
-   "hash": "b81e25eaf269",
-   "date": "2026-12-12"
+   "hash": "c73fd67a54d5",
+   "date": "2026-12-16"
   },
   "index.html#d-news": {
-   "hash": "3606b8d53d08",
-   "date": "2026-12-14"
+   "hash": "65f942c21bd6",
+   "date": "2026-12-16"
   },
   "world-cup/index.html#d-res-all": {
    "hash": "ddcfede4522e",
@@ -1911,28 +1911,28 @@
    "date": "2026-12-11"
   },
   "resorts/kanto/index.html#d-status": {
-   "hash": "9c0b6f70fd5a",
-   "date": "2026-12-10"
+   "hash": "995f1e38859b",
+   "date": "2026-12-16"
   },
   "resorts/niigata/index.html#d-status": {
-   "hash": "c63c659cd2be",
-   "date": "2026-12-11"
+   "hash": "b7f260b25cfa",
+   "date": "2026-12-16"
   },
   "resorts/nagano/index.html#d-status": {
-   "hash": "9993fa0d4d83",
-   "date": "2026-12-11"
+   "hash": "e94c36ea3751",
+   "date": "2026-12-16"
   },
   "resorts/west/index.html#d-status": {
    "hash": "621fddc90370",
    "date": "2026-12-10"
   },
   "resorts/index.html#d-status": {
-   "hash": "e3d297e91e8a",
-   "date": "2026-12-12"
+   "hash": "fda2597b9864",
+   "date": "2026-12-16"
   },
   "parks/index.html#d-status": {
-   "hash": "e3d297e91e8a",
-   "date": "2026-12-12"
+   "hash": "fda2597b9864",
+   "date": "2026-12-16"
   }
  }
 }
