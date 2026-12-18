@@ -23,9 +23,9 @@
    "name": "札幌国際スキー場",
    "pref": "北海道",
    "official": "https://www.sapporo-kokusai.jp/",
-   "text": "パウダースノーで営業中",
+   "text": "「Lounge THE 6」、2026年12月19日（土）からオープン",
    "kind": "公式の表示",
-   "since": "2026-12-10"
+   "since": "2026-12-18"
   },
   {
    "slug": "furano",
@@ -68,9 +68,9 @@
    "name": "ウイングヒルズ白鳥リゾート",
    "pref": "岐阜県",
    "official": "https://winghills.net/",
-   "text": "オープン日変更のお知らせ 2026年12月18日（金）に延期",
+   "text": "2026年12月18日（金）OPEN",
    "kind": "公式の表示",
-   "since": "2026-12-09"
+   "since": "2026-12-18"
   },
   {
    "slug": "naeba",
@@ -122,9 +122,9 @@
    "name": "たんばらスキーパーク（スキー場）",
    "pref": "群馬県",
    "official": "https://www.tambara.co.jp/winter/",
-   "text": "【営業再開】2026年12月17日（木）より再オープン決定",
+   "text": "たんばランド(キッズパーク)オープン延期について",
    "kind": "公式の表示",
-   "since": "2026-12-16"
+   "since": "2026-12-18"
   },
   {
    "slug": "ishiuchi",
@@ -539,7 +539,7 @@
   {
    "id": "64618",
    "start": "2027-02-05",
-   "end": "2027-02-08",
+   "end": "2027-02-07",
    "place": "Fukushima Yama",
    "cat": [
     "AC"
@@ -570,7 +570,7 @@
   {
    "id": "64619",
    "start": "2027-02-12",
-   "end": "2027-02-14",
+   "end": "2027-02-12",
    "place": "Tsugaike",
    "cat": [
     "AC"
@@ -1642,6 +1642,74 @@
     }
    ]
   },
+  "25598": {
+   "id": "25598",
+   "date": "2026-12-17",
+   "title": "review Parallel Giant Slalom Parallel Giant Slalom",
+   "cat": "WC",
+   "gender": "W",
+   "final": true,
+   "place": "Carezza",
+   "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=SB&raceid=25598",
+   "kind": "Women's Parallel Giant Slalom",
+   "rows": [
+    {
+     "rank": 1,
+     "name": "NADYRSHINA Sofiya",
+     "nation": "AIN",
+     "score": ""
+    },
+    {
+     "rank": 2,
+     "name": "CORATTI Jasmin",
+     "nation": "ITA",
+     "score": ""
+    },
+    {
+     "rank": 3,
+     "name": "WEI Lanxi",
+     "nation": "CAN",
+     "score": ""
+    },
+    {
+     "rank": 9,
+     "name": "MIKI Tsubaki",
+     "nation": "JPN",
+     "score": ""
+    }
+   ]
+  },
+  "25599": {
+   "id": "25599",
+   "date": "2026-12-17",
+   "title": "review Parallel Giant Slalom Parallel Giant Slalom",
+   "cat": "WC",
+   "gender": "M",
+   "final": true,
+   "place": "Carezza",
+   "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=SB&raceid=25599",
+   "kind": "Men's Parallel Giant Slalom",
+   "rows": [
+    {
+     "rank": 1,
+     "name": "CAVIEZEL Dario",
+     "nation": "SUI",
+     "score": ""
+    },
+    {
+     "rank": 2,
+     "name": "CHO Wanhee",
+     "nation": "KOR",
+     "score": ""
+    },
+    {
+     "rank": 3,
+     "name": "CORATTI Edwin",
+     "nation": "ITA",
+     "score": ""
+    }
+   ]
+  },
   "26251": {
    "id": "26251",
    "date": "2026-12-13",
@@ -1675,6 +1743,36 @@
   }
  },
  "news": [
+  {
+   "date": "2026-12-18",
+   "title": "2026年12月17日のカレッツァ（イタリア）のW杯 女子パラレル大回転の結果を載せました",
+   "url": "/world-cup/alpine/",
+   "src": "FIS"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "2026年12月17日のカレッツァ（イタリア）のW杯 男子パラレル大回転の結果を載せました",
+   "url": "/world-cup/alpine/",
+   "src": "FIS"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "札幌国際スキー場の公式の営業案内が変わりました：「Lounge THE 6」、2026年12月19日（土）からオープン",
+   "url": "https://www.sapporo-kokusai.jp/",
+   "src": "札幌国際スキー場"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "ウイングヒルズ白鳥リゾートの公式の営業案内が変わりました：2026年12月18日（金）OPEN",
+   "url": "https://winghills.net/",
+   "src": "ウイングヒルズ白鳥リゾート"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "たんばらスキーパーク（スキー場）の公式の営業案内が変わりました：たんばランド(キッズパーク)オープン延期について",
+   "url": "https://www.tambara.co.jp/winter/",
+   "src": "たんばらスキーパーク（スキー場）"
+  },
   {
    "date": "2026-12-16",
    "title": "たんばらスキーパーク（スキー場）の公式の営業案内が変わりました：【営業再開】2026年12月17日（木）より再オープン決定",
@@ -1824,59 +1922,29 @@
    "title": "2026年12月5日の北京（中国）のW杯 女子ビッグエアの結果を載せました",
    "url": "/world-cup/big-air/",
    "src": "FIS"
-  },
-  {
-   "date": "2026-12-06",
-   "title": "2026年12月5日のMylin（中国）のW杯 女子パラレル大回転の結果を載せました",
-   "url": "/world-cup/alpine/",
-   "src": "FIS"
-  },
-  {
-   "date": "2026-12-06",
-   "title": "2026年12月5日のMylin（中国）のW杯 男子パラレル大回転の結果を載せました",
-   "url": "/world-cup/alpine/",
-   "src": "FIS"
-  },
-  {
-   "date": "2026-12-06",
-   "title": "白馬八方尾根スキー場の公式の営業案内が変わりました：2026年12月5日 【本日スキー場終日クローズのお知らせ】2026年12月6日（日）",
-   "url": "https://www.happo-one.jp/",
-   "src": "白馬八方尾根スキー場"
-  },
-  {
-   "date": "2026-12-06",
-   "title": "志賀高原 焼額山スキー場の公式の営業案内が変わりました：第4ロマンスリフト 営業中",
-   "url": "https://www.princehotels.co.jp/ski/shiga/winter/",
-   "src": "志賀高原 焼額山スキー場"
-  },
-  {
-   "date": "2026-12-05",
-   "title": "白馬八方尾根スキー場の公式の営業案内が変わりました：2026年12月5日 【運行情報】上部リフト営業開始のお知らせ",
-   "url": "https://www.happo-one.jp/",
-   "src": "白馬八方尾根スキー場"
   }
  ],
  "log": [],
  "changed": {
   "index.html#d-week": {
-   "hash": "9c5ef98eb063",
-   "date": "2026-12-17"
+   "hash": "ffc1cfd6df82",
+   "date": "2026-12-18"
   },
   "index.html#d-latest": {
-   "hash": "d71451e19fcb",
-   "date": "2026-12-14"
+   "hash": "411e907a41d7",
+   "date": "2026-12-18"
   },
   "index.html#d-resorts": {
-   "hash": "c73fd67a54d5",
-   "date": "2026-12-16"
+   "hash": "fd23d5574327",
+   "date": "2026-12-18"
   },
   "index.html#d-news": {
-   "hash": "65f942c21bd6",
-   "date": "2026-12-16"
+   "hash": "5e3a2262958d",
+   "date": "2026-12-18"
   },
   "world-cup/index.html#d-res-all": {
-   "hash": "ddcfede4522e",
-   "date": "2026-12-14"
+   "hash": "b427ef2b49a5",
+   "date": "2026-12-18"
   },
   "world-cup/halfpipe/index.html#d-res-halfpipe": {
    "hash": "1355ab60d64d",
@@ -1891,28 +1959,28 @@
    "date": "2026-12-06"
   },
   "world-cup/alpine/index.html#d-res-alpine": {
-   "hash": "039df29fd062",
-   "date": "2026-12-13"
+   "hash": "eceb4ef18578",
+   "date": "2026-12-18"
   },
   "world-cup/snowboard-cross/index.html#d-res-snowboard-cross": {
    "hash": "8ac7a8ef73fa",
    "date": "2026-12-14"
   },
   "japan-team/index.html#d-jpn": {
-   "hash": "b2799de85e9d",
-   "date": "2026-12-14"
+   "hash": "5bfd8759fdf0",
+   "date": "2026-12-18"
   },
   "resorts/hokkaido/index.html#d-status": {
-   "hash": "372ea607f22e",
-   "date": "2026-12-12"
+   "hash": "857065d4db0c",
+   "date": "2026-12-18"
   },
   "resorts/tohoku/index.html#d-status": {
    "hash": "77fdc243153a",
    "date": "2026-12-11"
   },
   "resorts/kanto/index.html#d-status": {
-   "hash": "995f1e38859b",
-   "date": "2026-12-16"
+   "hash": "72a848d846d3",
+   "date": "2026-12-18"
   },
   "resorts/niigata/index.html#d-status": {
    "hash": "b7f260b25cfa",
@@ -1923,16 +1991,16 @@
    "date": "2026-12-16"
   },
   "resorts/west/index.html#d-status": {
-   "hash": "621fddc90370",
-   "date": "2026-12-10"
+   "hash": "916461dcc635",
+   "date": "2026-12-18"
   },
   "resorts/index.html#d-status": {
-   "hash": "fda2597b9864",
-   "date": "2026-12-16"
+   "hash": "d25891e67183",
+   "date": "2026-12-18"
   },
   "parks/index.html#d-status": {
-   "hash": "fda2597b9864",
-   "date": "2026-12-16"
+   "hash": "d25891e67183",
+   "date": "2026-12-18"
   }
  }
 }
