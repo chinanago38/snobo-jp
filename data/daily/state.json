@@ -185,9 +185,9 @@
    "name": "JAM福井勝山マウンテンリゾート スキー場",
    "pref": "福井県",
    "official": "https://jamresort.jp/",
-   "text": "2026年12月19日（土）よりWHITE SEASON営業開始（予定）",
+   "text": "【2026-27 WHITE SEASON】2026年12月19日（土）OPEN",
    "kind": "公式の表示",
-   "since": "2026-11-28"
+   "since": "2026-12-19"
   },
   {
    "slug": "rokko",
@@ -1744,6 +1744,12 @@
  },
  "news": [
   {
+   "date": "2026-12-19",
+   "title": "JAM福井勝山マウンテンリゾート スキー場の公式の営業案内が変わりました：【2026-27 WHITE SEASON】2026年12月19日（土）OPEN",
+   "url": "https://jamresort.jp/",
+   "src": "JAM福井勝山マウンテンリゾート スキー場"
+  },
+  {
    "date": "2026-12-18",
    "title": "2026年12月17日のカレッツァ（イタリア）のW杯 女子パラレル大回転の結果を載せました",
    "url": "/world-cup/alpine/",
@@ -1916,31 +1922,25 @@
    "title": "2026年12月5日の北京（中国）のW杯 男子ビッグエアの結果を載せました",
    "url": "/world-cup/big-air/",
    "src": "FIS"
-  },
-  {
-   "date": "2026-12-06",
-   "title": "2026年12月5日の北京（中国）のW杯 女子ビッグエアの結果を載せました",
-   "url": "/world-cup/big-air/",
-   "src": "FIS"
   }
  ],
  "log": [],
  "changed": {
   "index.html#d-week": {
-   "hash": "ffc1cfd6df82",
-   "date": "2026-12-18"
+   "hash": "501eb2370520",
+   "date": "2026-12-19"
   },
   "index.html#d-latest": {
    "hash": "411e907a41d7",
    "date": "2026-12-18"
   },
   "index.html#d-resorts": {
-   "hash": "fd23d5574327",
-   "date": "2026-12-18"
+   "hash": "7e73a0f6466c",
+   "date": "2026-12-19"
   },
   "index.html#d-news": {
-   "hash": "5e3a2262958d",
-   "date": "2026-12-18"
+   "hash": "45eef975b6fa",
+   "date": "2026-12-19"
   },
   "world-cup/index.html#d-res-all": {
    "hash": "b427ef2b49a5",
@@ -1991,16 +1991,16 @@
    "date": "2026-12-16"
   },
   "resorts/west/index.html#d-status": {
-   "hash": "916461dcc635",
-   "date": "2026-12-18"
+   "hash": "38675c82d871",
+   "date": "2026-12-19"
   },
   "resorts/index.html#d-status": {
-   "hash": "d25891e67183",
-   "date": "2026-12-18"
+   "hash": "817037bfc6b2",
+   "date": "2026-12-19"
   },
   "parks/index.html#d-status": {
-   "hash": "d25891e67183",
-   "date": "2026-12-18"
+   "hash": "817037bfc6b2",
+   "date": "2026-12-19"
   }
  }
 }
