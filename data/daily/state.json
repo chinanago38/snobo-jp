@@ -77,9 +77,9 @@
    "name": "苗場スキー場",
    "pref": "新潟県",
    "official": "https://www.princehotels.co.jp/ski/naeba/winter/",
-   "text": "【2026年12月16日更新】まとまった降雪が無くゲレンデを安全に滑走することが不可能なため、2026年12月18日（金）のスキー場オープンは延期とさせていただきます。",
+   "text": "苗場スキー場オープン延期・観光営業についてのお知らせ（2026年12月17日更新）",
    "kind": "公式の表示",
-   "since": "2026-12-16"
+   "since": "2026-12-20"
   },
   {
    "slug": "happo",
@@ -1426,6 +1426,49 @@
     }
    ]
   },
+  "25548": {
+   "id": "25548",
+   "date": "2026-12-19",
+   "title": "review Halfpipe Halfpipe",
+   "cat": "WC",
+   "gender": "W",
+   "final": true,
+   "place": "Copper",
+   "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=SB&raceid=25548",
+   "kind": "Women's Halfpipe",
+   "rows": [
+    {
+     "rank": 1,
+     "name": "ONO Mitsuki",
+     "nation": "JPN",
+     "score": "90.00"
+    },
+    {
+     "rank": 2,
+     "name": "MASTRO Maddie",
+     "nation": "USA",
+     "score": "83.50"
+    },
+    {
+     "rank": 3,
+     "name": "TAKEDA Rua",
+     "nation": "JPN",
+     "score": "80.50"
+    },
+    {
+     "rank": 6,
+     "name": "OHASHI Sorana",
+     "nation": "JPN",
+     "score": "72.25"
+    },
+    {
+     "rank": 10,
+     "name": "KUDO Rise",
+     "nation": "JPN",
+     "score": "31.25"
+    }
+   ]
+  },
   "25592": {
    "id": "25592",
    "date": "2026-12-06",
@@ -1710,6 +1753,135 @@
     }
    ]
   },
+  "25600": {
+   "id": "25600",
+   "date": "2026-12-19",
+   "title": "review Parallel Slalom Parallel Slalom",
+   "cat": "WC",
+   "gender": "W",
+   "final": true,
+   "place": "Davos",
+   "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=SB&raceid=25600",
+   "kind": "Women's Parallel Slalom",
+   "rows": [
+    {
+     "rank": 1,
+     "name": "DALMASSO Lucia",
+     "nation": "ITA",
+     "score": ""
+    },
+    {
+     "rank": 2,
+     "name": "TRAVINICHEVA Mariia",
+     "nation": "AIN",
+     "score": ""
+    },
+    {
+     "rank": 3,
+     "name": "NADYRSHINA Sofiya",
+     "nation": "AIN",
+     "score": ""
+    },
+    {
+     "rank": 10,
+     "name": "MIKI Tsubaki",
+     "nation": "JPN",
+     "score": ""
+    }
+   ]
+  },
+  "25601": {
+   "id": "25601",
+   "date": "2026-12-19",
+   "title": "review Parallel Slalom Parallel Slalom",
+   "cat": "WC",
+   "gender": "M",
+   "final": true,
+   "place": "Davos",
+   "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=SB&raceid=25601",
+   "kind": "Men's Parallel Slalom",
+   "rows": [
+    {
+     "rank": 1,
+     "name": "GAUDET Arnaud",
+     "nation": "CAN",
+     "score": ""
+    },
+    {
+     "rank": 2,
+     "name": "KHURTIN Ilia",
+     "nation": "AIN",
+     "score": ""
+    },
+    {
+     "rank": 3,
+     "name": "AUNER Arvid",
+     "nation": "AUT",
+     "score": ""
+    },
+    {
+     "rank": 16,
+     "name": "SHINOHARA Ryusuke",
+     "nation": "JPN",
+     "score": ""
+    }
+   ]
+  },
+  "25672": {
+   "id": "25672",
+   "date": "2026-12-19",
+   "title": "review Halfpipe Halfpipe",
+   "cat": "WC",
+   "gender": "M",
+   "final": true,
+   "place": "Copper",
+   "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=SB&raceid=25672",
+   "kind": "Men's Halfpipe",
+   "rows": [
+    {
+     "rank": 1,
+     "name": "BARBIERI Alessandro",
+     "nation": "USA",
+     "score": "94.75"
+    },
+    {
+     "rank": 2,
+     "name": "YAMADA Ryusei",
+     "nation": "JPN",
+     "score": "90.50"
+    },
+    {
+     "rank": 3,
+     "name": "TOTSUKA Yuto",
+     "nation": "JPN",
+     "score": "82.50"
+    },
+    {
+     "rank": 4,
+     "name": "HIRANO Ruka",
+     "nation": "JPN",
+     "score": "79.00"
+    },
+    {
+     "rank": 6,
+     "name": "MURAKAMI Konosuke",
+     "nation": "JPN",
+     "score": "75.25"
+    },
+    {
+     "rank": 7,
+     "name": "SHIGENO Shuichiro",
+     "nation": "JPN",
+     "score": "46.50"
+    },
+    {
+     "rank": 15,
+     "name": "SHIMASAKI Haku",
+     "nation": "JPN",
+     "score": "56.50"
+    }
+   ]
+  },
   "26251": {
    "id": "26251",
    "date": "2026-12-13",
@@ -1743,6 +1915,36 @@
   }
  },
  "news": [
+  {
+   "date": "2026-12-20",
+   "title": "2026年12月19日のコッパー（アメリカ）のW杯 男子ハーフパイプの結果を載せました",
+   "url": "/world-cup/halfpipe/",
+   "src": "FIS"
+  },
+  {
+   "date": "2026-12-20",
+   "title": "2026年12月19日のコッパー（アメリカ）のW杯 女子ハーフパイプの結果を載せました",
+   "url": "/world-cup/halfpipe/",
+   "src": "FIS"
+  },
+  {
+   "date": "2026-12-20",
+   "title": "2026年12月19日のダボス（スイス）のW杯 女子パラレル回転の結果を載せました",
+   "url": "/world-cup/alpine/",
+   "src": "FIS"
+  },
+  {
+   "date": "2026-12-20",
+   "title": "2026年12月19日のダボス（スイス）のW杯 男子パラレル回転の結果を載せました",
+   "url": "/world-cup/alpine/",
+   "src": "FIS"
+  },
+  {
+   "date": "2026-12-20",
+   "title": "苗場スキー場の公式の営業案内が変わりました：苗場スキー場オープン延期・観光営業についてのお知らせ（2026年12月17日更新）",
+   "url": "https://www.princehotels.co.jp/ski/naeba/winter/",
+   "src": "苗場スキー場"
+  },
   {
    "date": "2026-12-19",
    "title": "JAM福井勝山マウンテンリゾート スキー場の公式の営業案内が変わりました：【2026-27 WHITE SEASON】2026年12月19日（土）OPEN",
@@ -1892,63 +2094,33 @@
    "title": "ウイングヒルズ白鳥リゾートの公式の営業案内が変わりました：オープン日変更のお知らせ 2026年12月18日（金）に延期",
    "url": "https://winghills.net/",
    "src": "ウイングヒルズ白鳥リゾート"
-  },
-  {
-   "date": "2026-12-08",
-   "title": "野沢温泉スキー場の公式の営業案内が変わりました：2026年12月12日（土）～観光ゴンドラの営業を開始いたします",
-   "url": "https://nozawaski.com/",
-   "src": "野沢温泉スキー場"
-  },
-  {
-   "date": "2026-12-08",
-   "title": "ダイナランドスキー場の公式の営業案内が変わりました：ダイナランド好評営業中 幅広ゲレンデにパークアイテム４ヒットご用意",
-   "url": "https://www.dynaland.co.jp/",
-   "src": "ダイナランドスキー場"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "2026年12月6日のMylin（中国）のW杯 女子パラレル大回転の結果を載せました",
-   "url": "/world-cup/alpine/",
-   "src": "FIS"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "2026年12月6日のMylin（中国）のW杯 男子パラレル大回転の結果を載せました",
-   "url": "/world-cup/alpine/",
-   "src": "FIS"
-  },
-  {
-   "date": "2026-12-06",
-   "title": "2026年12月5日の北京（中国）のW杯 男子ビッグエアの結果を載せました",
-   "url": "/world-cup/big-air/",
-   "src": "FIS"
   }
  ],
  "log": [],
  "changed": {
   "index.html#d-week": {
-   "hash": "501eb2370520",
-   "date": "2026-12-19"
+   "hash": "02cde3bbf588",
+   "date": "2026-12-20"
   },
   "index.html#d-latest": {
-   "hash": "411e907a41d7",
-   "date": "2026-12-18"
+   "hash": "50c4dd972c56",
+   "date": "2026-12-20"
   },
   "index.html#d-resorts": {
-   "hash": "7e73a0f6466c",
-   "date": "2026-12-19"
+   "hash": "fa559bccf501",
+   "date": "2026-12-20"
   },
   "index.html#d-news": {
-   "hash": "45eef975b6fa",
-   "date": "2026-12-19"
+   "hash": "d51158a59f20",
+   "date": "2026-12-20"
   },
   "world-cup/index.html#d-res-all": {
-   "hash": "b427ef2b49a5",
-   "date": "2026-12-18"
+   "hash": "8520310bad34",
+   "date": "2026-12-20"
   },
   "world-cup/halfpipe/index.html#d-res-halfpipe": {
-   "hash": "1355ab60d64d",
-   "date": "2026-12-11"
+   "hash": "7d640b9b6366",
+   "date": "2026-12-20"
   },
   "world-cup/slopestyle/index.html#d-res-slopestyle": {
    "hash": "25f8228a9f53",
@@ -1959,16 +2131,16 @@
    "date": "2026-12-06"
   },
   "world-cup/alpine/index.html#d-res-alpine": {
-   "hash": "eceb4ef18578",
-   "date": "2026-12-18"
+   "hash": "1f00f1133c20",
+   "date": "2026-12-20"
   },
   "world-cup/snowboard-cross/index.html#d-res-snowboard-cross": {
    "hash": "8ac7a8ef73fa",
    "date": "2026-12-14"
   },
   "japan-team/index.html#d-jpn": {
-   "hash": "5bfd8759fdf0",
-   "date": "2026-12-18"
+   "hash": "c22470492522",
+   "date": "2026-12-20"
   },
   "resorts/hokkaido/index.html#d-status": {
    "hash": "857065d4db0c",
@@ -1983,8 +2155,8 @@
    "date": "2026-12-18"
   },
   "resorts/niigata/index.html#d-status": {
-   "hash": "b7f260b25cfa",
-   "date": "2026-12-16"
+   "hash": "a1b7867e737d",
+   "date": "2026-12-20"
   },
   "resorts/nagano/index.html#d-status": {
    "hash": "e94c36ea3751",
@@ -1995,12 +2167,12 @@
    "date": "2026-12-19"
   },
   "resorts/index.html#d-status": {
-   "hash": "817037bfc6b2",
-   "date": "2026-12-19"
+   "hash": "402ec64a7a79",
+   "date": "2026-12-20"
   },
   "parks/index.html#d-status": {
-   "hash": "817037bfc6b2",
-   "date": "2026-12-19"
+   "hash": "402ec64a7a79",
+   "date": "2026-12-20"
   }
  }
 }
