@@ -149,9 +149,9 @@
    "name": "野沢温泉スキー場",
    "pref": "長野県",
    "official": "https://nozawaski.com/",
-   "text": "2026年12月12日（土）～ゲレンデオープンまでの間、観光ゴンドラの営業をいたします。",
+   "text": "ゲレンデを安全に滑走できる降雪がなく、現在スキー場のオープンを延期しております。",
    "kind": "公式の表示",
-   "since": "2026-12-16"
+   "since": "2026-12-21"
   },
   {
    "slug": "geto",
@@ -1916,6 +1916,12 @@
  },
  "news": [
   {
+   "date": "2026-12-21",
+   "title": "野沢温泉スキー場の公式の営業案内が変わりました：ゲレンデを安全に滑走できる降雪がなく、現在スキー場のオープンを延期しております。",
+   "url": "https://nozawaski.com/",
+   "src": "野沢温泉スキー場"
+  },
+  {
    "date": "2026-12-20",
    "title": "2026年12月19日のコッパー（アメリカ）のW杯 男子ハーフパイプの結果を載せました",
    "url": "/world-cup/halfpipe/",
@@ -2088,31 +2094,25 @@
    "title": "ダイナランドスキー場の公式の営業案内が変わりました：ダイナランド好評営業中 オープニングキャンペーン実施中【駐車場無料 2026年12月11日（金）まで】【リフト券割引 2026年12月13日（日）まで】",
    "url": "https://www.dynaland.co.jp/",
    "src": "ダイナランドスキー場"
-  },
-  {
-   "date": "2026-12-09",
-   "title": "ウイングヒルズ白鳥リゾートの公式の営業案内が変わりました：オープン日変更のお知らせ 2026年12月18日（金）に延期",
-   "url": "https://winghills.net/",
-   "src": "ウイングヒルズ白鳥リゾート"
   }
  ],
  "log": [],
  "changed": {
   "index.html#d-week": {
-   "hash": "02cde3bbf588",
-   "date": "2026-12-20"
+   "hash": "586d49e9a949",
+   "date": "2026-12-21"
   },
   "index.html#d-latest": {
    "hash": "50c4dd972c56",
    "date": "2026-12-20"
   },
   "index.html#d-resorts": {
-   "hash": "fa559bccf501",
-   "date": "2026-12-20"
+   "hash": "1a78e9e7565f",
+   "date": "2026-12-21"
   },
   "index.html#d-news": {
-   "hash": "d51158a59f20",
-   "date": "2026-12-20"
+   "hash": "2bdcb2a81101",
+   "date": "2026-12-21"
   },
   "world-cup/index.html#d-res-all": {
    "hash": "8520310bad34",
@@ -2159,20 +2159,20 @@
    "date": "2026-12-20"
   },
   "resorts/nagano/index.html#d-status": {
-   "hash": "e94c36ea3751",
-   "date": "2026-12-16"
+   "hash": "7e21d7b84a87",
+   "date": "2026-12-21"
   },
   "resorts/west/index.html#d-status": {
    "hash": "38675c82d871",
    "date": "2026-12-19"
   },
   "resorts/index.html#d-status": {
-   "hash": "402ec64a7a79",
-   "date": "2026-12-20"
+   "hash": "8e71e7095557",
+   "date": "2026-12-21"
   },
   "parks/index.html#d-status": {
-   "hash": "402ec64a7a79",
-   "date": "2026-12-20"
+   "hash": "8e71e7095557",
+   "date": "2026-12-21"
   }
  }
 }
