@@ -149,9 +149,9 @@
    "name": "野沢温泉スキー場",
    "pref": "長野県",
    "official": "https://nozawaski.com/",
-   "text": "ゲレンデを安全に滑走できる降雪がなく、現在スキー場のオープンを延期しております。",
+   "text": "ゲレンデを安全に滑走できる積雪量がないため、現在スキー場のオープンを延期しております。",
    "kind": "公式の表示",
-   "since": "2026-12-21"
+   "since": "2026-12-22"
   },
   {
    "slug": "geto",
@@ -185,9 +185,9 @@
    "name": "JAM福井勝山マウンテンリゾート スキー場",
    "pref": "福井県",
    "official": "https://jamresort.jp/",
-   "text": "【2026-27 WHITE SEASON】2026年12月19日（土）OPEN",
+   "text": "【2026-27 WHITE SEASON】営業中",
    "kind": "公式の表示",
-   "since": "2026-12-19"
+   "since": "2026-12-22"
   },
   {
    "slug": "rokko",
@@ -212,9 +212,9 @@
    "name": "蔵王温泉スキー場",
    "pref": "山形県",
    "official": "https://zaomountainresort.com/ski/",
-   "text": "「中央ゲレンデ」2026年11月28日（土）・29（日）プレオープン予定のお知らせ",
+   "text": "中央ゲレンデ 営業中",
    "kind": "公式の表示",
-   "since": "2026-11-28"
+   "since": "2026-12-22"
   }
  ],
  "events": [
@@ -539,7 +539,7 @@
   {
    "id": "64618",
    "start": "2027-02-05",
-   "end": "2027-02-07",
+   "end": "2027-02-08",
    "place": "Fukushima Yama",
    "cat": [
     "AC"
@@ -551,6 +551,21 @@
    "nation": "JPN",
    "cancelled": false,
    "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=SB&eventid=64618&seasoncode=2027"
+  },
+  {
+   "id": "64619",
+   "start": "2027-02-11",
+   "end": "2027-02-13",
+   "place": "Tsugaike",
+   "cat": [
+    "AC"
+   ],
+   "disc": [
+    "SS"
+   ],
+   "nation": "JPN",
+   "cancelled": false,
+   "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=SB&eventid=64619&seasoncode=2027"
   },
   {
    "id": "64546",
@@ -566,21 +581,6 @@
    "nation": "BIH",
    "cancelled": false,
    "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=SB&eventid=64546&seasoncode=2027"
-  },
-  {
-   "id": "64619",
-   "start": "2027-02-12",
-   "end": "2027-02-12",
-   "place": "Tsugaike",
-   "cat": [
-    "AC"
-   ],
-   "disc": [
-    "SS"
-   ],
-   "nation": "JPN",
-   "cancelled": false,
-   "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=SB&eventid=64619&seasoncode=2027"
   },
   {
    "id": "62872",
@@ -1916,6 +1916,24 @@
  },
  "news": [
   {
+   "date": "2026-12-22",
+   "title": "野沢温泉スキー場の公式の営業案内が変わりました：ゲレンデを安全に滑走できる積雪量がないため、現在スキー場のオープンを延期しております。",
+   "url": "https://nozawaski.com/",
+   "src": "野沢温泉スキー場"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "JAM福井勝山マウンテンリゾート スキー場の公式の営業案内が変わりました：【2026-27 WHITE SEASON】営業中",
+   "url": "https://jamresort.jp/",
+   "src": "JAM福井勝山マウンテンリゾート スキー場"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "蔵王温泉スキー場の公式の営業案内が変わりました：中央ゲレンデ 営業中",
+   "url": "https://zaomountainresort.com/ski/",
+   "src": "蔵王温泉スキー場"
+  },
+  {
    "date": "2026-12-21",
    "title": "野沢温泉スキー場の公式の営業案内が変わりました：ゲレンデを安全に滑走できる降雪がなく、現在スキー場のオープンを延期しております。",
    "url": "https://nozawaski.com/",
@@ -2076,43 +2094,25 @@
    "title": "石打丸山スキー場の公式の営業案内が変わりました：26-27シーズンの石打丸山スキー場オープン延期のお知らせ",
    "url": "https://ishiuchi.or.jp/winter/",
    "src": "石打丸山スキー場"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "夏油高原スキー場の公式の営業案内が変わりました：スキー場営業の休止継続と温泉営業開始延期のお知らせ",
-   "url": "https://www.getokogen.com/winter/",
-   "src": "夏油高原スキー場"
-  },
-  {
-   "date": "2026-12-10",
-   "title": "札幌国際スキー場の公式の営業案内が変わりました：パウダースノーで営業中",
-   "url": "https://www.sapporo-kokusai.jp/",
-   "src": "札幌国際スキー場"
-  },
-  {
-   "date": "2026-12-10",
-   "title": "ダイナランドスキー場の公式の営業案内が変わりました：ダイナランド好評営業中 オープニングキャンペーン実施中【駐車場無料 2026年12月11日（金）まで】【リフト券割引 2026年12月13日（日）まで】",
-   "url": "https://www.dynaland.co.jp/",
-   "src": "ダイナランドスキー場"
   }
  ],
  "log": [],
  "changed": {
   "index.html#d-week": {
-   "hash": "586d49e9a949",
-   "date": "2026-12-21"
+   "hash": "ea21529039db",
+   "date": "2026-12-22"
   },
   "index.html#d-latest": {
    "hash": "50c4dd972c56",
    "date": "2026-12-20"
   },
   "index.html#d-resorts": {
-   "hash": "1a78e9e7565f",
-   "date": "2026-12-21"
+   "hash": "d94fc7140394",
+   "date": "2026-12-22"
   },
   "index.html#d-news": {
-   "hash": "2bdcb2a81101",
-   "date": "2026-12-21"
+   "hash": "0589f3efda40",
+   "date": "2026-12-22"
   },
   "world-cup/index.html#d-res-all": {
    "hash": "8520310bad34",
@@ -2147,8 +2147,8 @@
    "date": "2026-12-18"
   },
   "resorts/tohoku/index.html#d-status": {
-   "hash": "77fdc243153a",
-   "date": "2026-12-11"
+   "hash": "458da5b216f9",
+   "date": "2026-12-22"
   },
   "resorts/kanto/index.html#d-status": {
    "hash": "72a848d846d3",
@@ -2159,20 +2159,20 @@
    "date": "2026-12-20"
   },
   "resorts/nagano/index.html#d-status": {
-   "hash": "7e21d7b84a87",
-   "date": "2026-12-21"
+   "hash": "6ca13c51119e",
+   "date": "2026-12-22"
   },
   "resorts/west/index.html#d-status": {
-   "hash": "38675c82d871",
-   "date": "2026-12-19"
+   "hash": "f3f73aba4c30",
+   "date": "2026-12-22"
   },
   "resorts/index.html#d-status": {
-   "hash": "8e71e7095557",
-   "date": "2026-12-21"
+   "hash": "3c3ff8cccbb1",
+   "date": "2026-12-22"
   },
   "parks/index.html#d-status": {
-   "hash": "8e71e7095557",
-   "date": "2026-12-21"
+   "hash": "3c3ff8cccbb1",
+   "date": "2026-12-22"
   }
  }
 }
