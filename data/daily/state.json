@@ -212,9 +212,9 @@
    "name": "蔵王温泉スキー場",
    "pref": "山形県",
    "official": "https://zaomountainresort.com/ski/",
-   "text": "中央ゲレンデ 営業中",
+   "text": "中央ゲレンデ 営業中 一部滑走不可",
    "kind": "公式の表示",
-   "since": "2026-12-22"
+   "since": "2026-12-23"
   }
  ],
  "events": [
@@ -1916,6 +1916,12 @@
  },
  "news": [
   {
+   "date": "2026-12-23",
+   "title": "蔵王温泉スキー場の公式の営業案内が変わりました：中央ゲレンデ 営業中 一部滑走不可",
+   "url": "https://zaomountainresort.com/ski/",
+   "src": "蔵王温泉スキー場"
+  },
+  {
    "date": "2026-12-22",
    "title": "野沢温泉スキー場の公式の営業案内が変わりました：ゲレンデを安全に滑走できる積雪量がないため、現在スキー場のオープンを延期しております。",
    "url": "https://nozawaski.com/",
@@ -2088,31 +2094,25 @@
    "title": "白馬八方尾根スキー場の公式の営業案内が変わりました：2026年12月11日 【営業情報】スキー場営業再開延期のお知らせ",
    "url": "https://www.happo-one.jp/",
    "src": "白馬八方尾根スキー場"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "石打丸山スキー場の公式の営業案内が変わりました：26-27シーズンの石打丸山スキー場オープン延期のお知らせ",
-   "url": "https://ishiuchi.or.jp/winter/",
-   "src": "石打丸山スキー場"
   }
  ],
  "log": [],
  "changed": {
   "index.html#d-week": {
-   "hash": "ea21529039db",
-   "date": "2026-12-22"
+   "hash": "8e1bf43e9108",
+   "date": "2026-12-23"
   },
   "index.html#d-latest": {
    "hash": "50c4dd972c56",
    "date": "2026-12-20"
   },
   "index.html#d-resorts": {
-   "hash": "d94fc7140394",
-   "date": "2026-12-22"
+   "hash": "738f51357509",
+   "date": "2026-12-23"
   },
   "index.html#d-news": {
-   "hash": "0589f3efda40",
-   "date": "2026-12-22"
+   "hash": "79fe371915eb",
+   "date": "2026-12-23"
   },
   "world-cup/index.html#d-res-all": {
    "hash": "8520310bad34",
@@ -2147,8 +2147,8 @@
    "date": "2026-12-18"
   },
   "resorts/tohoku/index.html#d-status": {
-   "hash": "458da5b216f9",
-   "date": "2026-12-22"
+   "hash": "569edf762c1a",
+   "date": "2026-12-23"
   },
   "resorts/kanto/index.html#d-status": {
    "hash": "72a848d846d3",
@@ -2167,12 +2167,12 @@
    "date": "2026-12-22"
   },
   "resorts/index.html#d-status": {
-   "hash": "3c3ff8cccbb1",
-   "date": "2026-12-22"
+   "hash": "c967598c7406",
+   "date": "2026-12-23"
   },
   "parks/index.html#d-status": {
-   "hash": "3c3ff8cccbb1",
-   "date": "2026-12-22"
+   "hash": "c967598c7406",
+   "date": "2026-12-23"
   }
  }
 }
