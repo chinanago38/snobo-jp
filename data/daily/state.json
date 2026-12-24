@@ -68,9 +68,9 @@
    "name": "ウイングヒルズ白鳥リゾート",
    "pref": "岐阜県",
    "official": "https://winghills.net/",
-   "text": "2026年12月18日（金）OPEN",
+   "text": "2026年12月26日（土）キッズゲレンデOPEN 2026年12月26日～2027年1月3日は『こどもの日』リフト券1500円",
    "kind": "公式の表示",
-   "since": "2026-12-18"
+   "since": "2026-12-24"
   },
   {
    "slug": "naeba",
@@ -122,9 +122,9 @@
    "name": "たんばらスキーパーク（スキー場）",
    "pref": "群馬県",
    "official": "https://www.tambara.co.jp/winter/",
-   "text": "たんばランド(キッズパーク)オープン延期について",
+   "text": "たんばランド(キッズパーク)2026年12月19日（土）～オープン延期について",
    "kind": "公式の表示",
-   "since": "2026-12-18"
+   "since": "2026-12-24"
   },
   {
    "slug": "ishiuchi",
@@ -1916,6 +1916,18 @@
  },
  "news": [
   {
+   "date": "2026-12-24",
+   "title": "ウイングヒルズ白鳥リゾートの公式の営業案内が変わりました：2026年12月26日（土）キッズゲレンデOPEN 2026年12月26日～2027年1月3日は『こどもの日』リフト券1500円",
+   "url": "https://winghills.net/",
+   "src": "ウイングヒルズ白鳥リゾート"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "たんばらスキーパーク（スキー場）の公式の営業案内が変わりました：たんばランド(キッズパーク)2026年12月19日（土）～オープン延期について",
+   "url": "https://www.tambara.co.jp/winter/",
+   "src": "たんばらスキーパーク（スキー場）"
+  },
+  {
    "date": "2026-12-23",
    "title": "蔵王温泉スキー場の公式の営業案内が変わりました：中央ゲレンデ 営業中 一部滑走不可",
    "url": "https://zaomountainresort.com/ski/",
@@ -2082,37 +2094,25 @@
    "title": "2026年12月11日のシークレットガーデン（中国）のW杯 男子ハーフパイプの結果を載せました",
    "url": "/world-cup/halfpipe/",
    "src": "FIS"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "2026年12月11日のシークレットガーデン（中国）のW杯 女子ハーフパイプの結果を載せました",
-   "url": "/world-cup/halfpipe/",
-   "src": "FIS"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "白馬八方尾根スキー場の公式の営業案内が変わりました：2026年12月11日 【営業情報】スキー場営業再開延期のお知らせ",
-   "url": "https://www.happo-one.jp/",
-   "src": "白馬八方尾根スキー場"
   }
  ],
  "log": [],
  "changed": {
   "index.html#d-week": {
-   "hash": "8e1bf43e9108",
-   "date": "2026-12-23"
+   "hash": "f148fa2aaf68",
+   "date": "2026-12-24"
   },
   "index.html#d-latest": {
    "hash": "50c4dd972c56",
    "date": "2026-12-20"
   },
   "index.html#d-resorts": {
-   "hash": "738f51357509",
-   "date": "2026-12-23"
+   "hash": "f8a46cacfd1c",
+   "date": "2026-12-24"
   },
   "index.html#d-news": {
-   "hash": "79fe371915eb",
-   "date": "2026-12-23"
+   "hash": "f649af83cf97",
+   "date": "2026-12-24"
   },
   "world-cup/index.html#d-res-all": {
    "hash": "8520310bad34",
@@ -2151,8 +2151,8 @@
    "date": "2026-12-23"
   },
   "resorts/kanto/index.html#d-status": {
-   "hash": "72a848d846d3",
-   "date": "2026-12-18"
+   "hash": "e599a6b48936",
+   "date": "2026-12-24"
   },
   "resorts/niigata/index.html#d-status": {
    "hash": "a1b7867e737d",
@@ -2163,16 +2163,16 @@
    "date": "2026-12-22"
   },
   "resorts/west/index.html#d-status": {
-   "hash": "f3f73aba4c30",
-   "date": "2026-12-22"
+   "hash": "d39e506995a6",
+   "date": "2026-12-24"
   },
   "resorts/index.html#d-status": {
-   "hash": "c967598c7406",
-   "date": "2026-12-23"
+   "hash": "e39de7dfcbf1",
+   "date": "2026-12-24"
   },
   "parks/index.html#d-status": {
-   "hash": "c967598c7406",
-   "date": "2026-12-23"
+   "hash": "e39de7dfcbf1",
+   "date": "2026-12-24"
   }
  }
 }
