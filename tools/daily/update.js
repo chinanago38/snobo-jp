@@ -5,6 +5,10 @@
 const fs = require("fs"), path = require("path"), crypto = require("crypto");
 const ROOT = path.join(__dirname, "..", ".."), D = path.join(ROOT, "data", "daily");
 const { sections, renderOne, kindOf, place, GENDER } = require("./render.js");
+const OS = require("./open-status.js");
+// 機械の読み取りを断った所は開かない（12/25）。PC では一覧（refused-hosts.json）も足す
+const REFUSED = new Set(["www.princehotels.co.jp"]); try { for (const h of Object.keys(JSON.parse(fs.readFileSync("E:/claudecode/seo-system/data/refused-hosts.json", "utf8")))) REFUSED.add(h); } catch { }
+const refused = (u) => { try { return REFUSED.has(new URL(u).host); } catch { return true; } };
 const HOST = "xn--zckzb0b.jp", BASE = "https://" + HOST;
 const UA = "chinanago-henshubu-bot/1.0 (snobo-jp; daily update; +https://xn--zckzb0b.jp/about/)";
 const DRY = process.argv.includes("--dry"), NOFETCH = process.argv.includes("--no-fetch");
@@ -15,7 +19,7 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const T = (s) => s.replace(/<!--[\s\S]*?-->/g, " ").replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, " ").replace(/<[^>]+>/g, " ").replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").replace(/&#0?39;/g, "'").replace(/\s+/g, " ").trim();
 const log = (...a) => console.log(...a);
 let fetched = 0;
-async function get(url) { await sleep(fetched++ ? 1200 : 0); const r = await fetch(url, { headers: { "User-Agent": UA, "Accept-Language": "ja,en" }, redirect: "follow", signal: AbortSignal.timeout(30000) }); if (!r.ok) throw new Error(r.status + " " + url); return await r.text(); }
+async function get(url) { if (refused(url)) throw new Error("読み取りを断られた所 " + url); await sleep(fetched++ ? 1200 : 0); const r = await fetch(url, { headers: { "User-Agent": UA, "Accept-Language": "ja,en" }, redirect: "follow", signal: AbortSignal.timeout(30000) }); if (!r.ok) throw new Error(r.status + " " + url); return await r.text(); }
 const MON = { Jan: 1, Feb: 2, Mar: 3, Apr: 4, May: 5, Jun: 6, Jul: 7, Aug: 8, Sep: 9, Oct: 10, Nov: 11, Dec: 12 };
 const iso = (y, m, d) => `${y}-${String(m).padStart(2, "0")}-${String(d).padStart(2, "0")}`;
 function parseRange(t) { // "26-28 Nov 2026" / "12 Dec 2026" / "30 Jan-01 Feb 2027" / "30 Dec 2026-02 Jan 2027"
@@ -135,22 +139,29 @@ async function resortStatus(r) {
     } catch (e) { log("★FIS で失敗", e.message); process.exitCode = 2; }
     try { const n = await sajNews(); const have = new Set((S.news || []).map((x) => x.url)); for (const x of n) if (!have.has(x.url)) notes.push(x); log("SAJ", n.length); } catch (e) { log("★SAJ の RSS で失敗", e.message); }
     for (const r of S.resorts) {
+      if (refused(r.official)) { log("  開かない（断られた所）", r.slug); continue; }
       try {
         const line = await resortStatus(r); if (!line) { log("  変わらず（行なし）", r.slug); continue; }
         if (line !== r.text) { const first = r.kind !== "公式の表示"; r.text = line; r.kind = "公式の表示"; r.since = TODAY; log("  更新", r.slug, line); if (!first) notes.push({ date: TODAY, title: `${r.name}の公式の営業案内が変わりました：${line}`, url: r.official, src: r.name }); }
       } catch (e) { log("  ★", r.slug, e.message); }
     }
   }
+  // ---- 「いま滑れるか」のカード：公式に、確かめた時の言葉がまだあるかだけを見る（無ければ書き換えず、日付が古くなる）
+  if (!NOFETCH) {
+    const O = OS.load();
+    for (const r of O.resorts) { if (r.refused || refused(r.url) || !(r.proof || r.count)) continue; try { log("  カード", r.slug, OS.check(r, T((await get(r.url)).replace(/<img\b[^>]*?\balt="([^"]*)"[^>]*>/gi, " $1 ")), TODAY)); } catch (e) { log("  ★カード", r.slug, e.message); } }
+    if (!DRY) OS.save(O);
+  }
   if (notes.length) S.news = notes.concat(S.news || []).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 30);
   // ---- 欄の差し替え
   const changedFiles = new Set(); S.changed = S.changed || {};
   for (const s of sections(S, names, TODAY)) {
     const f = path.join(ROOT, s.file); if (!fs.existsSync(f)) continue;
-    const { key, body } = renderOne(s, S); const hsh = crypto.createHash("md5").update(body).digest("hex").slice(0, 12);
-    if (!S.changed[key] || S.changed[key].hash !== hsh) S.changed[key] = { hash: hsh, date: TODAY };
+    const { key, body } = renderOne(s, S); const hsh = crypto.createHash("md5").update(body.replace(/<time class="rs-at"[\s\S]*?<\/time>/g, "")).digest("hex").slice(0, 12);
+    const moved = !S.changed[key] || S.changed[key].hash !== hsh; if (moved) S.changed[key] = { hash: hsh, date: TODAY };
     const html = renderOne(s, S).html; const cur = fs.readFileSync(f, "utf8"); const re = new RegExp(`<section class="daily" id="${s.id}">[\\s\\S]*?</section>`);
     if (!re.test(cur)) { log("  欄が無い", s.file, s.id); continue; }
-    const nx = cur.replace(re, () => html); if (nx !== cur) { if (!DRY) fs.writeFileSync(f, nx); changedFiles.add(s.file); }
+    const nx = cur.replace(re, () => html); if (nx !== cur) { if (!DRY) fs.writeFileSync(f, nx); if (moved) changedFiles.add(s.file); } // 確かめた日だけの違いは lastmod を動かさない
   }
   // ---- sitemap の lastmod（変わった面だけ）と IndexNow の一覧
   const urls = [...changedFiles].map((f) => BASE + "/" + f.replace(/index\.html$/, ""));

@@ -2099,20 +2099,20 @@
  "log": [],
  "changed": {
   "index.html#d-week": {
-   "hash": "f148fa2aaf68",
-   "date": "2026-12-24"
+   "hash": "f2353d9da5dd",
+   "date": "2026-12-25"
   },
   "index.html#d-latest": {
    "hash": "50c4dd972c56",
    "date": "2026-12-20"
   },
   "index.html#d-resorts": {
-   "hash": "f8a46cacfd1c",
-   "date": "2026-12-24"
+   "hash": "acf4539ce708",
+   "date": "2026-12-25"
   },
   "index.html#d-news": {
-   "hash": "f649af83cf97",
-   "date": "2026-12-24"
+   "hash": "2dce3fe812c6",
+   "date": "2026-12-25"
   },
   "world-cup/index.html#d-res-all": {
    "hash": "8520310bad34",
@@ -2143,36 +2143,36 @@
    "date": "2026-12-20"
   },
   "resorts/hokkaido/index.html#d-status": {
-   "hash": "857065d4db0c",
-   "date": "2026-12-18"
+   "hash": "a9cb9048dbac",
+   "date": "2026-12-25"
   },
   "resorts/tohoku/index.html#d-status": {
-   "hash": "569edf762c1a",
-   "date": "2026-12-23"
+   "hash": "abf0eddbc1d3",
+   "date": "2026-12-25"
   },
   "resorts/kanto/index.html#d-status": {
-   "hash": "e599a6b48936",
-   "date": "2026-12-24"
+   "hash": "6dcaab3cc5d0",
+   "date": "2026-12-25"
   },
   "resorts/niigata/index.html#d-status": {
-   "hash": "a1b7867e737d",
-   "date": "2026-12-20"
+   "hash": "6069215922b5",
+   "date": "2026-12-25"
   },
   "resorts/nagano/index.html#d-status": {
-   "hash": "6ca13c51119e",
-   "date": "2026-12-22"
+   "hash": "ff174c9902c0",
+   "date": "2026-12-25"
   },
   "resorts/west/index.html#d-status": {
-   "hash": "d39e506995a6",
-   "date": "2026-12-24"
+   "hash": "91bd8b3b39fd",
+   "date": "2026-12-25"
   },
   "resorts/index.html#d-status": {
-   "hash": "e39de7dfcbf1",
-   "date": "2026-12-24"
+   "hash": "acf4539ce708",
+   "date": "2026-12-25"
   },
   "parks/index.html#d-status": {
-   "hash": "e39de7dfcbf1",
-   "date": "2026-12-24"
+   "hash": "acf4539ce708",
+   "date": "2026-12-25"
   }
  }
 }

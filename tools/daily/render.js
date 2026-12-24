@@ -24,7 +24,7 @@ function week(S, today) {
   const end = new Date(Date.parse(today) + 7 * 864e5).toISOString().slice(0, 10);
   const ev = (S.events || []).filter((e) => !e.cancelled && e.start <= end && e.end >= today).sort((a, b) => a.start.localeCompare(b.start));
   const rows = ev.map((e) => [`<b>${jdRange(e.start, e.end)}</b>${e.start <= today && e.end >= today ? ' <span class="badge">開催中</span>' : ""}`, `<a href="${eventLink(e)}">${esc(place(e.place))}</a>`, esc(e.cat.map((c) => CAT[c] || c).join("・")), esc(e.disc.map((d) => DISC[d] || d).join("・"))]);
-  const inner = rows.length ? tbl(["日程", "会場", "区分", "種目"], rows) : `<p>${jd(today)}から7日のあいだに、FISの日程に載っているスノーボードの大会はありません。次の大会は大会の日程の面で確かめられます。</p>`;
+  const inner = rows.length ? tbl(["日程", "会場", "区分", "種目"], rows) : `<p>${jd(today)}から7日のあいだに、FISの日程に載っているスノーボードの大会はありません。次の大会は大会の日程のページで確かめられます。</p>`;
   return inner;
 }
 function latest(S, names) {
@@ -43,13 +43,23 @@ function jpn(S, names) {
   return tbl(["日付・会場", "種目", "順位", "選手"], rows.slice(0, 20));
 }
 const REGION = { "resorts/hokkaido": ["sapporo-kokusai", "furano", "grand-hirafu", "rusutsu"], "resorts/tohoku": ["appi", "geto", "zao"], "resorts/kanto": ["marunuma", "tambara", "hunter"], "resorts/niigata": ["kagura", "naeba", "gala", "ishiuchi"], "resorts/nagano": ["karuizawa", "happo", "nozawa", "yakebitai"], "resorts/west": ["yeti", "winghills", "dynaland", "jam-katsuyama", "rokko", "megahira"] };
-function status(S, slug) {
-  const list = REGION[slug] || Object.values(REGION).flat();
-  const rows = list.map((k) => (S.resorts || []).find((x) => x.slug === k)).filter(Boolean).map((r) => { const reg = Object.keys(REGION).find((g) => REGION[g].includes(r.slug)); return [`<a href="${esc(r.official)}" rel="nofollow noopener" target="_blank">${esc(r.name)}</a><br><small>${esc(r.pref)}${slug === "top" && reg ? `・<a href="/${reg}/">地域の面</a>` : ""}</small>`, `${r.kind === "公式の表示" ? "公式トップの案内：" + esc(r.text) : esc(r.text)}<br><small>${jd(r.since)}に確認</small>`]; });
-  return tbl(["スキー場", "今季のオープンの状況"], rows) + `<p class="small">雪の量で、オープンの日や滑れるコースは変わります。出かける前に、各スキー場の公式の営業案内をご確認ください。</p>`;
+const OS = require("./open-status.js");
+const status = (S, slug, today) => OS.html(REGION, slug, today); // カードと地図（中身は data/daily/open-status.json）
+// スキー場の知らせは、公式の見出しを写さず「滑れるかどうか」だけを自分の言葉で。形のはっきりしない物・関係のない物は出さない
+const CHG = /^(.+?)の公式の営業案内が変わりました：(.+)$/;
+function say(title) {
+  const m = CHG.exec(title), q = m[2].normalize("NFKC"), nm = m[1].replace(/（スキー場）$| スキー場$/, ""), D = (/\d{4}年\d+月\d+日/.exec(q) || [])[0];
+  if (/キッズゲレンデ ?OPEN/.test(q) && D) return `${nm}は、キッズゲレンデを${D}に開く予定です`;
+  if (/キッズ|ランド|温泉|レストラン|ラウンジ|Lounge|イベント|スクール|レンタル|早割|シーズン券/i.test(q)) return "";
+  if (/オープンを延期|オープン延期|営業再開延期/.test(q)) return `${nm}は、営業を始める日を延ばしています`;
+  if (/中央ゲレンデ 営業中/.test(q)) return `${nm}は、中央ゲレンデだけ滑れます`;
+  if (/営業再開|再オープン/.test(q) && D) return `${nm}は、${D}に営業を再開する案内を出しています`;
+  if (/営業中$/.test(q)) return `${nm}は、営業中です`;
+  if (/OPEN$|オープン$/.test(q) && D) return `${nm}は、${D}に開く案内を出しています`;
+  return "";
 }
 function news(S) {
-  const N = (S.news || []).slice(0, 10);
+  const seen = new Set(), N = (S.news || []).map((n) => { if (!CHG.test(n.title)) return n; const t = say(n.title); return t && !seen.has(t) && seen.add(t) ? { ...n, title: t, src: "" } : null; }).filter(Boolean).slice(0, 10);
   if (!N.length) return `<p>お知らせはまだありません。</p>`;
   return `<ul class="chk">${N.map((n) => `<li><b>${jd(n.date)}</b> ${n.url ? `<a href="${esc(n.url)}"${/^https?:/.test(n.url) ? ' rel="nofollow noopener" target="_blank"' : ""}>${esc(n.title)}</a>` : esc(n.title)}${n.src ? `（${esc(n.src)}）` : ""}</li>`).join("")}</ul>`;
 }
@@ -59,14 +69,14 @@ function sections(S, names, today) {
   const add = (file, id, title, fn, note) => out.push({ file, id, title, fn, note });
   add("index.html", "d-week", "今日・今週の大会", () => week(S, today), fisLink);
   add("index.html", "d-latest", "最新の結果", () => latest(S, names), fisLink);
-  add("index.html", "d-resorts", "スキー場のオープン情報", () => status(S, "top"), "出典：各スキー場の公式・");
+  add("index.html", "d-resorts", "スキー場のオープン情報", () => status(S, "top", today), "出典：各スキー場の公式・");
   add("index.html", "d-news", "お知らせ", () => news(S), "出典：全日本スキー・スノーボード連盟・FIS・各スキー場の公式・");
   add("world-cup/index.html", "d-res-all", "2026-27年のW杯の結果", () => resByDisc(S, names, ""), fisLink);
   for (const d of ["halfpipe", "slopestyle", "big-air", "alpine", "snowboard-cross"]) add(`world-cup/${d}/index.html`, "d-res-" + d, "今季のW杯の結果", () => resByDisc(S, names, d), fisLink);
   add("japan-team/index.html", "d-jpn", "日本の選手の最近の成績（W杯・世界選手権）", () => jpn(S, names), fisLink);
-  for (const r of Object.keys(REGION)) add(`${r}/index.html`, "d-status", "今季のオープンの状況", () => status(S, r), "出典：各スキー場の公式・");
-  add("resorts/index.html", "d-status", "今季のオープンの状況", () => status(S, "all"), "出典：各スキー場の公式・");
-  add("parks/index.html", "d-status", "今季のオープンの状況", () => status(S, "all"), "出典：各スキー場の公式・");
+  for (const r of Object.keys(REGION)) add(`${r}/index.html`, "d-status", "今季のオープンの状況", () => status(S, r, today), "出典：各スキー場の公式・");
+  add("resorts/index.html", "d-status", "今季のオープンの状況", () => status(S, "all", today), "出典：各スキー場の公式・");
+  add("parks/index.html", "d-status", "今季のオープンの状況", () => status(S, "all", today), "出典：各スキー場の公式・");
   return out;
 }
 // 欄の HTML（確かめた日は、その欄の中身が最後に変わった日）
