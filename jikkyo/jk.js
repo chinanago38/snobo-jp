@@ -145,6 +145,7 @@
   function today(d, now) {
     var days = [], by = {}, t = now ? ymd(now) : '', o = '', k;
     (d.program || []).forEach(function (p) { var x = p.s.slice(0, 10); if (!by[x]) { by[x] = []; days.push(x); } by[x].push(p); });
+    if (!days.length) return '<p class="jkc-say">予定の時刻は、公式の発表待ちです。</p>'; /* 12/25 予定が1件も無い日（年末年始など）で止まらない */
     k = days.indexOf(t) >= 0 ? t : days.filter(function (x) { return x > t; })[0] || days[days.length - 1];
     if (!now) k = days[0]; if (d.main && by[d.main] && (!now || t < d.main)) k = d.main;
     function tb(x, go) {
@@ -159,13 +160,17 @@
     days.forEach(function (x) { if (x !== k) o += '<details data-k="pd' + x + '"><summary>' + dl(x) + ' の予定' + (t && x < t ? '（終わった日）' : '') + '</summary>' + tb(x) + '</details>'; });
     return o;
   }
+  /* 12/25 行の写真（12点目）：行に ph がある時だけ出す。印は class="jk-ph"。写真を付けるのは photo/ph.js */
+  var PCSS = '<style>.jk-ph{margin:8px 0 6px;padding:0;max-width:520px}.jk-ph>a{display:block;border-radius:8px;overflow:hidden;cursor:zoom-in;text-decoration:none}.jk-ph img{display:block;width:100%;height:auto;margin:0;border:0;border-radius:0;aspect-ratio:16/9;object-fit:cover}.jk-ph figcaption{margin:5px 0 0;padding:0;background:none;color:inherit;font-size:.8rem!important;font-weight:400;line-height:1.5!important;text-align:left}.jk-ph small{display:block;font-size:.72rem!important;font-weight:400;line-height:1.5!important;overflow-wrap:anywhere}.jk-ph small a{color:inherit;text-decoration:underline}@media(min-width:760px){li.jk-hp{display:flow-root!important}.jk-ph{float:right;width:220px;margin:2px 0 4px 18px}.jk-ph img{aspect-ratio:3/2}li.jk-hp .jkc-x,li.jk-hp .jkc-vs{overflow:hidden}li.jk-hp>.jkc-u{display:inline!important;margin-right:.8em}}</style>';
+  function pho(p) { return p && p.src ? '<figure class="jk-ph"><a href="' + esc(p.src) + '"><img src="' + esc(p.src) + '" alt="' + esc(p.alt) + '" width="' + +p.w + '" height="' + +p.h + '" loading="lazy" decoding="async"></a><figcaption>' + esc(p.alt) + '<small>写真：' + esc(p.cr) + (p.lic ? '・' + (p.url ? '<a href="' + esc(p.url) + '" rel="noopener">' + esc(p.lic) + '</a>' : esc(p.lic)) : '') + '</small></figcaption></figure>' : ''; }
   /* 1行。みんなの声（・で始まる行）は1つずつ吹き出しに分ける（12/22 まで画面の部品がやっていた事を、Google が読む形でも同じに） */
   function row(i, D) {
     var x = String(i.x), v = [], a;
     if (i.s === 'm' && /(^|\n)\s*・/.test(x)) { a = x.split('\n'); v = a.filter(function (z) { return /^\s*・/.test(z); }); x = a.filter(function (z) { return !/^\s*・/.test(z); }).join('\n'); }
-    return '<li data-k="' + esc(i.d + i.t + i.s + String(i.x).slice(0, 12)) + '" class="i-' + esc(i.s) + (i.big ? ' big' : '') + '"><b class="jkc-t">' + (i.tl ? (D === true ? '<small>' + dy(i.d) + '</small> ' : '') + esc(i.tl) : i.nt && !i.sh ? (D === true ? '<small>' + dy(i.d) + '</small> ' : '') + (i.nt === 2 ? '確認日' : '公表日') : (D === true ? '<small>' + dy(i.d) + '</small> ' : '') + (i.about ? nm(+i.t.slice(0, 2)) + '時ごろ' : nm(tm(i.t)))) + '</b>' + (i.p ? '<b class="jkc-p">' + esc(i.p) + '</b>' : '') + '<span class="jkc-s jkc-' + esc(i.s) + '">' + (LB[i.s] === i.p ? '' : i.p === '予想の時刻' ? 'ファンの予想サイトから' : LB[i.s] || '') + '</span>' + (x ? '<span class="jkc-x' + (v.length && x.trim() === 'X に書かれた声です。' ? ' x0' : '') + '">' + esc(x) + '</span>' : '') + (v.length ? '<span class="jkc-vs">' + v.map(function (z) { return '<span class="jkc-v">' + esc(z.replace(/^\s*・\s*/, '')) + '</span>'; }).join('') + '</span>' + (v.length > 3 ? '<button type="button" class="jkc-mv" hidden>ほかの声を見る（あと' + (v.length - 3) + '）</button>' : '') : '') + (i.u ? '<a class="jkc-u" href="' + esc(i.u) + '" rel="noopener">' + esc(i.un || '元の公式ページ') + '</a>' : '') + (i.l && !(typeof location === 'object' && location.pathname === i.l[0]) ? '<a class="jkc-u jkc-in" href="' + esc(i.l[0]) + '">' + esc(i.l[1]) + '</a>' : '') + '</li>';
+    return '<li data-k="' + esc(i.d + i.t + i.s + String(i.x).slice(0, 12)) + '" class="i-' + esc(i.s) + (i.big ? ' big' : '') + (i.ph ? ' jk-hp' : '') + '"><b class="jkc-t">' + (i.tl ? (D === true ? '<small>' + dy(i.d) + '</small> ' : '') + esc(i.tl) : i.nt && !i.sh ? (D === true ? '<small>' + dy(i.d) + '</small> ' : '') + (i.nt === 2 ? '確認日' : '公表日') : (D === true ? '<small>' + dy(i.d) + '</small> ' : '') + (i.about ? nm(+i.t.slice(0, 2)) + '時ごろ' : nm(tm(i.t)))) + '</b>' + (i.p ? '<b class="jkc-p">' + esc(i.p) + '</b>' : '') + '<span class="jkc-s jkc-' + esc(i.s) + '">' + (LB[i.s] === i.p ? '' : i.p === '予想の時刻' ? 'ファンの予想サイトから' : LB[i.s] || '') + '</span>' + pho(i.ph) + (x ? '<span class="jkc-x' + (v.length && x.trim() === 'X に書かれた声です。' ? ' x0' : '') + '">' + esc(x) + '</span>' : '') + (v.length ? '<span class="jkc-vs">' + v.map(function (z) { return '<span class="jkc-v">' + esc(z.replace(/^\s*・\s*/, '')) + '</span>'; }).join('') + '</span>' + (v.length > 3 ? '<button type="button" class="jkc-mv" hidden>ほかの声を見る（あと' + (v.length - 3) + '）</button>' : '') : '') + (i.u ? '<a class="jkc-u" href="' + esc(i.u) + '" rel="noopener">' + esc(i.un || '元の公式ページ') + '</a>' : '') + (i.l && !(typeof location === 'object' && location.pathname === i.l[0]) ? '<a class="jkc-u jkc-in" href="' + esc(i.l[0]) + '">' + esc(i.l[1]) + '</a>' : '') + '</li>';
   }
-  function log(d, now, N) {
+  function log(d, now, N) { var h = log0(d, now, N); return h.indexOf('class="jk-ph"') < 0 ? h : h + PCSS; }
+  function log0(d, now, N) {
     var L = last(d), o = '';
     /* 12/22 声を確かめたが足す物が無かった時も、いつ見たかを出す（止まって見えないように） */
     var v = L.filter(function (i) { return i.s === 'm'; })[0], k = d.chk;
@@ -270,6 +275,13 @@
     if (Math.abs(a.top - q.top) > 60 || b(r) - b(l) < 260) return;
     l.appendChild(v); v.style.marginTop = '26px';
   }
+  /* 12/25 行の写真を押すと大きく（JS が無い時は写真だけが開く） */
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('.jk-ph>a'), g, f, c; if (!a || e.ctrlKey || e.metaKey || e.shiftKey || !G.HTMLDialogElement) return; e.preventDefault();
+    f = a.parentNode; g = document.createElement('dialog'); g.setAttribute('aria-label', '写真'); g.style.cssText = 'box-sizing:border-box;width:min(94vw,900px);max-width:none;max-height:94vh;margin:auto;padding:12px;border:0;border-radius:12px;overflow:auto;background:#fff;color:#16202c;font-size:15px;line-height:1.6';
+    g.innerHTML = '<img src="' + esc(a.getAttribute('href')) + '" alt="" style="display:block;width:100%;max-height:72vh;object-fit:contain;border-radius:8px"><p style="margin:10px 0;color:#16202c"></p><button type="button" style="display:block;width:100%;min-height:46px;border:0;border-radius:8px;background:#16202c;color:#fff;font:inherit;font-weight:700;cursor:pointer">閉じる</button>';
+    c = f.querySelector('figcaption'); g.children[1].innerHTML = c ? c.innerHTML : ''; [].forEach.call(g.querySelectorAll('p a'), function (z) { z.style.color = '#0f4c81'; }); g.addEventListener('click', function (x) { if (x.target === g || x.target.nodeName !== 'A') g.close(); }); g.addEventListener('close', function () { g.remove(); }); document.body.appendChild(g); g.showModal(); g.children[2].focus();
+  });
   setTimeout(bal, 1500); setTimeout(bal, 4000);
   load(); setInterval(load, 60000); setInterval(function () { (G.__jkKeep || function (f) { f(); })(draw); }, 30000); document.addEventListener('visibilitychange', load);
 })(typeof window === 'undefined' ? this : window);
