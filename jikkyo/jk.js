@@ -98,6 +98,22 @@
   say(); if (window.MutationObserver) [].forEach.call(D.querySelectorAll('[data-jk]'), function (e) { new MutationObserver(say).observe(e, { childList: true, subtree: true }); });
   if (D.readyState === 'complete') dock(); else { addEventListener('load', dock); setTimeout(dock, 1500); }
 })();/*JKSKIN:end*/
+;/* JKUP 12/25 右下の「上へ」ボタン。広告に重なる間は出さない */
+(function (W) { 'use strict'; if (!W || !W.document || W.__jkUp) return; W.__jkUp = 1; var D = W.document, b, tk = 0;
+  function mk() { if (b || !D.body || D.querySelector('#jkup,.pagetop,.page-top,#pagetop,#page-top,.back-to-top,#back-to-top,.to-top,#totop')) return;
+    var s = D.createElement('style'); s.textContent = '#jkup{position:fixed;z-index:900;right:max(14px,calc(50vw - 552px + 14px));bottom:96px;width:54px;height:54px;margin:0;padding:0;border:2px solid rgba(15,35,70,.14);border-radius:50%;background:#fff;color:#12305c;box-shadow:0 6px 18px rgba(0,0,0,.28);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;font:800 11px/1 system-ui,sans-serif;cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .2s,transform .2s,visibility .2s;-webkit-tap-highlight-color:transparent}#jkup.on{opacity:1;visibility:visible;transform:none}#jkup:hover{background:#eef4ff}#jkup:focus-visible{outline:3px solid #ff9d2e;outline-offset:2px}#jkup svg{display:block;width:20px;height:16px}@media print{#jkup{display:none}}@media(prefers-reduced-motion:reduce){#jkup{transition:none}}';
+    D.head.appendChild(s); b = D.createElement('button'); b.id = 'jkup'; b.type = 'button'; b.setAttribute('aria-label', 'Top'); b.innerHTML = '<svg viewBox="0 0 20 16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l7-7 7 7"/></svg><span></span>';
+    var ja = /^ja|^$/i.test(D.documentElement.lang || ''); b.lastChild.textContent = ja ? '上へ' : 'TOP'; if (ja) b.setAttribute('aria-label', 'ページの先頭へ');
+    b.addEventListener('click', function () { var r = W.matchMedia && W.matchMedia('(prefers-reduced-motion:reduce)').matches; W.scrollTo({ top: 0, behavior: r || W.scrollY > 9000 ? 'auto' : 'smooth' }); });
+    D.body.appendChild(b); see(); }
+  function see() { tk = 0; if (!b) return; var h = W.innerHeight, an = 0, hit = false, L = D.querySelectorAll('ins.adsbygoogle'), i, r, q, f;
+    for (i = 0; i < L.length; i++) if (L[i].getAttribute('data-anchor-status') === 'displayed' && W.getComputedStyle(L[i]).position === 'fixed') { r = L[i].getBoundingClientRect(); if (r.height && r.top > h / 2 && r.top < h) an = Math.max(an, h - r.top); }
+    b.style.bottom = (an ? an + 74 : 96) + 'px'; q = b.getBoundingClientRect();
+    for (i = 0; i < L.length && !hit; i++) { r = L[i].getBoundingClientRect(); hit = r.height > 20 && r.width > 20 && r.left < q.right + 6 && r.right > q.left - 6 && r.top < q.bottom + 16 && r.bottom > q.top - 16; }
+    b.classList.toggle('on', W.scrollY > h * 1.2 && !hit); }
+  function on() { if (!tk) tk = W.setTimeout(see, 120); }
+  if (D.body) mk(); else D.addEventListener('DOMContentLoaded', mk); W.addEventListener('scroll', on, { passive: true }); W.addEventListener('resize', on); W.setInterval(see, 3000);
+})(typeof window === 'undefined' ? null : window);
 
 (function (G) {
   var SIX = 1; /* 1＝静的なサイト用（年つきの日付・X の声の札）。six.js がここだけを 1 に替えて six/core.js を作る */
@@ -285,19 +301,3 @@
   setTimeout(bal, 1500); setTimeout(bal, 4000);
   load(); setInterval(load, 60000); setInterval(function () { (G.__jkKeep || function (f) { f(); })(draw); }, 30000); document.addEventListener('visibilitychange', load);
 })(typeof window === 'undefined' ? this : window);
-;/* JKUP 12/25 右下の「上へ」ボタン。広告に重なる間は出さない */
-(function (W) { 'use strict'; if (!W || !W.document || W.__jkUp) return; W.__jkUp = 1; var D = W.document, b, tk = 0;
-  function mk() { if (b || !D.body || D.querySelector('#jkup,.pagetop,.page-top,#pagetop,#page-top,.back-to-top,#back-to-top,.to-top,#totop')) return;
-    var s = D.createElement('style'); s.textContent = '#jkup{position:fixed;z-index:900;right:max(14px,calc(50vw - 552px + 14px));bottom:96px;width:54px;height:54px;margin:0;padding:0;border:2px solid rgba(15,35,70,.14);border-radius:50%;background:#fff;color:#12305c;box-shadow:0 6px 18px rgba(0,0,0,.28);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;font:800 11px/1 system-ui,sans-serif;cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .2s,transform .2s,visibility .2s;-webkit-tap-highlight-color:transparent}#jkup.on{opacity:1;visibility:visible;transform:none}#jkup:hover{background:#eef4ff}#jkup:focus-visible{outline:3px solid #ff9d2e;outline-offset:2px}#jkup svg{display:block;width:20px;height:16px}@media print{#jkup{display:none}}@media(prefers-reduced-motion:reduce){#jkup{transition:none}}';
-    D.head.appendChild(s); b = D.createElement('button'); b.id = 'jkup'; b.type = 'button'; b.setAttribute('aria-label', 'Top'); b.innerHTML = '<svg viewBox="0 0 20 16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l7-7 7 7"/></svg><span></span>';
-    var ja = /^ja|^$/i.test(D.documentElement.lang || ''); b.lastChild.textContent = ja ? '上へ' : 'TOP'; if (ja) b.setAttribute('aria-label', 'ページの先頭へ');
-    b.addEventListener('click', function () { var r = W.matchMedia && W.matchMedia('(prefers-reduced-motion:reduce)').matches; W.scrollTo({ top: 0, behavior: r || W.scrollY > 9000 ? 'auto' : 'smooth' }); });
-    D.body.appendChild(b); see(); }
-  function see() { tk = 0; if (!b) return; var h = W.innerHeight, an = 0, hit = false, L = D.querySelectorAll('ins.adsbygoogle'), i, r, q, f;
-    for (i = 0; i < L.length; i++) if (L[i].getAttribute('data-anchor-status') === 'displayed' && W.getComputedStyle(L[i]).position === 'fixed') { r = L[i].getBoundingClientRect(); if (r.height && r.top > h / 2 && r.top < h) an = Math.max(an, h - r.top); }
-    b.style.bottom = (an ? an + 74 : 96) + 'px'; q = b.getBoundingClientRect();
-    for (i = 0; i < L.length && !hit; i++) { r = L[i].getBoundingClientRect(); hit = r.height > 20 && r.width > 20 && r.left < q.right + 6 && r.right > q.left - 6 && r.top < q.bottom + 16 && r.bottom > q.top - 16; }
-    b.classList.toggle('on', W.scrollY > h * 1.2 && !hit); }
-  function on() { if (!tk) tk = W.setTimeout(see, 120); }
-  if (D.body) mk(); else D.addEventListener('DOMContentLoaded', mk); W.addEventListener('scroll', on, { passive: true }); W.addEventListener('resize', on); W.setInterval(see, 3000);
-})(typeof window === 'undefined' ? null : window);
