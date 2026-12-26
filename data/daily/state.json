@@ -23,9 +23,9 @@
    "name": "札幌国際スキー場",
    "pref": "北海道",
    "official": "https://www.sapporo-kokusai.jp/",
-   "text": "「Lounge THE 6」、2026年12月19日（土）からオープン",
+   "text": "2026年12月26日（土）、大雪による道路通行止めのため営業中止",
    "kind": "公式の表示",
-   "since": "2026-12-18"
+   "since": "2026-12-26"
   },
   {
    "slug": "furano",
@@ -149,9 +149,9 @@
    "name": "野沢温泉スキー場",
    "pref": "長野県",
    "official": "https://nozawaski.com/",
-   "text": "ゲレンデを安全に滑走できる積雪量がないため、現在スキー場のオープンを延期しております。",
+   "text": "野沢温泉スキー場は、 2026年12月26日（土）より、やまびこDコースをオープンし、スキー場の営業を再開 いたします。",
    "kind": "公式の表示",
-   "since": "2026-12-22"
+   "since": "2026-12-26"
   },
   {
    "slug": "geto",
@@ -1916,6 +1916,18 @@
  },
  "news": [
   {
+   "date": "2026-12-26",
+   "title": "札幌国際スキー場の公式の営業案内が変わりました：2026年12月26日（土）、大雪による道路通行止めのため営業中止",
+   "url": "https://www.sapporo-kokusai.jp/",
+   "src": "札幌国際スキー場"
+  },
+  {
+   "date": "2026-12-26",
+   "title": "野沢温泉スキー場の公式の営業案内が変わりました：野沢温泉スキー場は、 2026年12月26日（土）より、やまびこDコースをオープンし、スキー場の営業を再開 いたします。",
+   "url": "https://nozawaski.com/",
+   "src": "野沢温泉スキー場"
+  },
+  {
    "date": "2026-12-24",
    "title": "ウイングヒルズ白鳥リゾートの公式の営業案内が変わりました：2026年12月26日（土）キッズゲレンデOPEN 2026年12月26日～2027年1月3日は『こどもの日』リフト券1500円",
    "url": "https://winghills.net/",
@@ -2082,33 +2094,21 @@
    "title": "2026年12月12日のコルティナ・ダンペッツォ（イタリア）のW杯 男子パラレル大回転の結果を載せました",
    "url": "/world-cup/alpine/",
    "src": "FIS"
-  },
-  {
-   "date": "2026-12-12",
-   "title": "ルスツリゾートスキー場の公式の営業案内が変わりました：2026年12月13日（日）よりヘブンリーエリアの一部がオープン",
-   "url": "https://rusutsu.com/winter-lift-tickets/",
-   "src": "ルスツリゾートスキー場"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "2026年12月11日のシークレットガーデン（中国）のW杯 男子ハーフパイプの結果を載せました",
-   "url": "/world-cup/halfpipe/",
-   "src": "FIS"
   }
  ],
  "log": [],
  "changed": {
   "index.html#d-week": {
-   "hash": "f2353d9da5dd",
-   "date": "2026-12-25"
+   "hash": "9bafcd521207",
+   "date": "2026-12-26"
   },
   "index.html#d-latest": {
    "hash": "50c4dd972c56",
    "date": "2026-12-20"
   },
   "index.html#d-resorts": {
-   "hash": "acf4539ce708",
-   "date": "2026-12-25"
+   "hash": "3f4d1ad3c7e5",
+   "date": "2026-12-26"
   },
   "index.html#d-news": {
    "hash": "2dce3fe812c6",
@@ -2151,8 +2151,8 @@
    "date": "2026-12-25"
   },
   "resorts/kanto/index.html#d-status": {
-   "hash": "6dcaab3cc5d0",
-   "date": "2026-12-25"
+   "hash": "1a5a304078c3",
+   "date": "2026-12-26"
   },
   "resorts/niigata/index.html#d-status": {
    "hash": "6069215922b5",
@@ -2167,12 +2167,12 @@
    "date": "2026-12-25"
   },
   "resorts/index.html#d-status": {
-   "hash": "acf4539ce708",
-   "date": "2026-12-25"
+   "hash": "3f4d1ad3c7e5",
+   "date": "2026-12-26"
   },
   "parks/index.html#d-status": {
-   "hash": "acf4539ce708",
-   "date": "2026-12-25"
+   "hash": "3f4d1ad3c7e5",
+   "date": "2026-12-26"
   }
  }
 }
