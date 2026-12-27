@@ -131,7 +131,8 @@
   function ad(p) { return p.s.slice(11, 16) === '00:00' && p.e.slice(11, 16) === '23:59'; }
   /* 数字だけを大きく見せるための印（字は同じ） */
   function nm(s) { return String(s).replace(/\d+/g, '<span class="n">$&</span>'); }
-  function dh(x) { return nm(dy(x)).replace(/^(<span class="n">\d{4}<\/span>年)/, '<small>$1</small>'); }
+  function dyi(i) { var s = dy(i.d); return i.yr && !/^\d{4}年/.test(s) ? i.d.slice(0, 4) + '年' + s : s; } /* 12/27 過去の記録の行（yr:1）は年を付ける */
+  function dh(x, a) { var s = dy(x); if (a && a.some(function (i) { return i.yr; }) && !/^\d{4}年/.test(s)) s = x.slice(0, 4) + '年' + s; return nm(s).replace(/^(<span class="n">\d{4}<\/span>年)/, '<small>$1</small>'); }
   function tm(t) { return +t.slice(0, 2) + '時' + t.slice(3) + '分'; }
   function rest(ms, n) { var m = Math.ceil(ms / 6e4), d = Math.floor(m / 1440), h = Math.floor(m % 1440 / 60); if (d >= 2 && n) d = Math.floor((n + ms + 324e5) / 864e5) - Math.floor((n + 324e5) / 864e5); /* 何日あとかは暦の日で数える */ return d >= 2 ? d + '日' : d ? d + '日' + (h ? h + '時間' : '') : (h ? h + '時間' : '') + (m % 60 || !h ? m % 60 + '分' : ''); }
   function last(d) { return (d.items || []).slice().sort(function (a, b) { var x = a.d + a.t, y = b.d + b.t; return x < y ? 1 : x > y ? -1 : 0; }); }
@@ -150,7 +151,7 @@
     for (i = 0; i < L.length; i++) if (L[i].big) { f = L[i]; break; }
     if (d.flash && d.flash.x) f = { x: d.flash.x, t: d.flash.t, d: d.flash.d, s: d.flash.s || 'h' };
     if (f && now && !over && now - P(f.d + 'T' + f.t + ':00+09:00') > 20 * 36e5) f = null;
-    h += '<p class="jkc-fl-l">' + esc(over || d.done ? d.overL || '結果' : d.flashL || '速報') + '<small>' + (f ? dl(f.d) + ' ' + tm(f.t) + '・' + LB[f.s] : esc(!SIX || /^\d{4}年/.test(d.updated || '') ? d.updated : new Date(Date.now() + 324e5).getUTCFullYear() + '年' + (d.updated || '')) + ' 現在') + '</small></p>';
+    h += '<p class="jkc-fl-l">' + esc(over || d.done ? d.overL || '結果' : d.flashL || '速報') + '<small>' + (f ? dl(f.d) + ' ' + tm(f.t) + '・' + (f.sl || LB[f.s]) : esc(!SIX || /^\d{4}年/.test(d.updated || '') ? d.updated : new Date(Date.now() + 324e5).getUTCFullYear() + '年' + (d.updated || '')) + ' 現在') + '</small></p>';
     h += '<p class="jkc-fl-x">' + esc(f ? f.x : bef(d, now)) + '</p>';
     if (!over && !d.done) {
       if (q.c.length) { var A = q.c.slice().reverse(); w.push('<span class="jkc-w on"><b class="jkc-on">いまの時間の予定</b> <span class="jkc-wt">' + A.slice(0, 4).map(function (p) { return esc(p.n) + (ad(p) ? '' : '（' + hm(p.s) + '〜' + (p.o ? '' : hm(p.e)) + '）'); }).join('、') + (A.length > 4 ? '、ほか' + (A.length - 4) + 'か所' : '') + '</span></span>'); }
@@ -190,7 +191,7 @@
   function row(i, D) {
     var x = String(i.x), v = [], a;
     if (i.s === 'm' && /(^|\n)\s*・/.test(x)) { a = x.split('\n'); v = a.filter(function (z) { return /^\s*・/.test(z); }); x = a.filter(function (z) { return !/^\s*・/.test(z); }).join('\n'); }
-    return '<li data-k="' + esc(i.d + i.t + i.s + String(i.x).slice(0, 12)) + '" class="i-' + esc(i.s) + (i.big ? ' big' : '') + (i.ph ? ' jk-hp' : '') + '">' + (i.ic && RIC[i.ic] ? '<b class="jkc-t jk-icb"><svg class="jk-ic" viewBox="0 0 24 24" aria-hidden="true">' + RIC[i.ic] + '</svg><small>' + esc(i.tl) + '</small>' : '<b class="jkc-t">' + (i.tl ? (D === true ? '<small>' + dy(i.d) + '</small> ' : '') + esc(i.tl) : i.nt && !i.sh ? (D === true ? '<small>' + dy(i.d) + '</small> ' : '') + (i.nt === 2 ? '確認日' : '公表日') : (D === true ? '<small>' + dy(i.d) + '</small> ' : '') + (i.about ? nm(+i.t.slice(0, 2)) + '時ごろ' : nm(tm(i.t))))) + '</b>' + (i.p ? '<b class="jkc-p">' + esc(i.p) + '</b>' : '') + '<span class="jkc-s jkc-' + esc(i.s) + '">' + (i.ic || LB[i.s] === i.p ? '' : i.p === '予想の時刻' ? 'ファンの予想サイトから' : LB[i.s] || '') + '</span>' + pho(i.ph) + (x ? '<span class="jkc-x' + (v.length && x.trim() === 'X に書かれた声です。' ? ' x0' : '') + '">' + esc(x) + '</span>' : '') + (v.length ? '<span class="jkc-vs">' + v.map(function (z) { return '<span class="jkc-v">' + esc(z.replace(/^\s*・\s*/, '')) + '</span>'; }).join('') + '</span>' + (v.length > 3 ? '<button type="button" class="jkc-mv" hidden>ほかの声を見る（あと' + (v.length - 3) + '）</button>' : '') : '') + (i.u ? '<a class="jkc-u" href="' + esc(i.u) + '" rel="noopener">' + esc(i.un || '元の公式ページ') + '</a>' : '') + (i.l && !(typeof location === 'object' && location.pathname === i.l[0]) ? '<a class="jkc-u jkc-in" href="' + esc(i.l[0]) + '">' + esc(i.l[1]) + '</a>' : '') + '</li>';
+    return '<li data-k="' + esc(i.d + i.t + i.s + String(i.x).slice(0, 12)) + '" class="i-' + esc(i.s) + (i.big ? ' big' : '') + (i.ph ? ' jk-hp' : '') + '">' + (i.ic && RIC[i.ic] ? '<b class="jkc-t jk-icb"><svg class="jk-ic" viewBox="0 0 24 24" aria-hidden="true">' + RIC[i.ic] + '</svg><small>' + esc(i.tl) + '</small>' : '<b class="jkc-t">' + (i.tl ? (D === true ? '<small>' + dyi(i) + '</small> ' : '') + esc(i.tl) : i.nt && !i.sh ? (D === true ? '<small>' + dyi(i) + '</small> ' : '') + (i.nt === 2 ? '確認日' : '公表日') : (D === true ? '<small>' + dyi(i) + '</small> ' : '') + (i.about ? nm(+i.t.slice(0, 2)) + '時ごろ' : nm(tm(i.t))))) + '</b>' + (i.p ? '<b class="jkc-p">' + esc(i.p) + '</b>' : '') + '<span class="jkc-s jkc-' + esc(i.s) + '">' + (i.ic || LB[i.s] === i.p ? '' : i.p === '予想の時刻' ? 'ファンの予想サイトから' : i.sl || LB[i.s] || '') + '</span>' + pho(i.ph) + (x ? '<span class="jkc-x' + (v.length && x.trim() === 'X に書かれた声です。' ? ' x0' : '') + '">' + esc(x) + '</span>' : '') + (v.length ? '<span class="jkc-vs">' + v.map(function (z) { return '<span class="jkc-v">' + esc(z.replace(/^\s*・\s*/, '')) + '</span>'; }).join('') + '</span>' + (v.length > 3 ? '<button type="button" class="jkc-mv" hidden>ほかの声を見る（あと' + (v.length - 3) + '）</button>' : '') : '') + (i.u ? '<a class="jkc-u" href="' + esc(i.u) + '" rel="noopener">' + esc(i.un || '元の公式ページ') + '</a>' : '') + (i.l && !(typeof location === 'object' && location.pathname === i.l[0]) ? '<a class="jkc-u jkc-in" href="' + esc(i.l[0]) + '">' + esc(i.l[1]) + '</a>' : '') + '</li>';
   }
   function log(d, now, N) { var h = log0(d, now, N); if (h.indexOf('class="jk-ic"') > -1) h += ICSS; return h.indexOf('class="jk-ph"') < 0 ? h : h + PCSS; }
   function log0(d, now, N) {
@@ -211,7 +212,7 @@
     var TEN = 10;
     function days2(A) {
       var by = {}, ds = [], z = ''; A.forEach(function (i) { if (!by[i.d]) { by[i.d] = []; ds.push(i.d); } by[i.d].push(i); });
-      ds.forEach(function (x) { z += '<h3 class="jkc-d">' + dh(x) + '</h3>' + all(by[x]); }); return z;
+      ds.forEach(function (x) { z += '<h3 class="jkc-d">' + dh(x, by[x]) + '</h3>' + all(by[x]); }); return z;
     }
     function all(A) {
       var g = [], hr = A.length > 11, z = ''; A.forEach(function (i) { var h = !hr || i.nt || i.tl ? '' : +i.t.slice(0, 2) + '時台', w = g[g.length - 1]; if (!w || w[0] !== h) g.push(w = [h, []]); w[1].push(i); });
