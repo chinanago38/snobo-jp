@@ -23,9 +23,9 @@
    "name": "札幌国際スキー場",
    "pref": "北海道",
    "official": "https://www.sapporo-kokusai.jp/",
-   "text": "2026年12月26日（土）、大雪による道路通行止めのため営業中止",
+   "text": "雪遊び広場\"SNOW PLAYGROUND\"大好評営業中",
    "kind": "公式の表示",
-   "since": "2026-12-26"
+   "since": "2026-12-28"
   },
   {
    "slug": "furano",
@@ -68,9 +68,9 @@
    "name": "ウイングヒルズ白鳥リゾート",
    "pref": "岐阜県",
    "official": "https://winghills.net/",
-   "text": "2026年12月26日（土）キッズゲレンデOPEN 2026年12月26日～2027年1月3日は『こどもの日』リフト券1500円",
+   "text": "2026年12月26日～2027年1月3日は『こどもの日』リフト券1500円 キッズゲレンデOPEN",
    "kind": "公式の表示",
-   "since": "2026-12-24"
+   "since": "2026-12-28"
   },
   {
    "slug": "naeba",
@@ -86,9 +86,9 @@
    "name": "白馬八方尾根スキー場",
    "pref": "長野県",
    "official": "https://www.happo-one.jp/",
-   "text": "2026年12月27日 【リフト運行】グラートクワッドリフト 営業開始遅延のお知らせ(2026年12月27日）",
+   "text": "2026年12月28日 【リフト運行状況】営業開始遅延のお知らせ(2026年12月28日）",
    "kind": "公式の表示",
-   "since": "2026-12-27"
+   "since": "2026-12-28"
   },
   {
    "slug": "appi",
@@ -1916,6 +1916,24 @@
  },
  "news": [
   {
+   "date": "2026-12-28",
+   "title": "札幌国際スキー場の公式の営業案内が変わりました：雪遊び広場\"SNOW PLAYGROUND\"大好評営業中",
+   "url": "https://www.sapporo-kokusai.jp/",
+   "src": "札幌国際スキー場"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "ウイングヒルズ白鳥リゾートの公式の営業案内が変わりました：2026年12月26日～2027年1月3日は『こどもの日』リフト券1500円 キッズゲレンデOPEN",
+   "url": "https://winghills.net/",
+   "src": "ウイングヒルズ白鳥リゾート"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "白馬八方尾根スキー場の公式の営業案内が変わりました：2026年12月28日 【リフト運行状況】営業開始遅延のお知らせ(2026年12月28日）",
+   "url": "https://www.happo-one.jp/",
+   "src": "白馬八方尾根スキー場"
+  },
+  {
    "date": "2026-12-27",
    "title": "白馬八方尾根スキー場の公式の営業案内が変わりました：2026年12月27日 【リフト運行】グラートクワッドリフト 営業開始遅延のお知らせ(2026年12月27日）",
    "url": "https://www.happo-one.jp/",
@@ -2076,43 +2094,25 @@
    "title": "2026年12月13日のチェルビニア（イタリア）のW杯 男子スノーボードクロスの結果を載せました",
    "url": "/world-cup/snowboard-cross/",
    "src": "FIS"
-  },
-  {
-   "date": "2026-12-14",
-   "title": "2026年12月13日のブリッケンリッジ（アメリカ）のW杯 男子スロープスタイルの結果を載せました",
-   "url": "/world-cup/slopestyle/",
-   "src": "FIS"
-  },
-  {
-   "date": "2026-12-14",
-   "title": "2026年12月13日のブリッケンリッジ（アメリカ）のW杯 女子スロープスタイルの結果を載せました",
-   "url": "/world-cup/slopestyle/",
-   "src": "FIS"
-  },
-  {
-   "date": "2026-12-13",
-   "title": "2026年12月12日のチェルビニア（イタリア）のW杯 女子スノーボードクロスの結果を載せました",
-   "url": "/world-cup/snowboard-cross/",
-   "src": "FIS"
   }
  ],
  "log": [],
  "changed": {
   "index.html#d-week": {
-   "hash": "b02cd08cae70",
-   "date": "2026-12-27"
+   "hash": "7c5f9fc58f5c",
+   "date": "2026-12-28"
   },
   "index.html#d-latest": {
    "hash": "50c4dd972c56",
    "date": "2026-12-20"
   },
   "index.html#d-resorts": {
-   "hash": "dab3151470ff",
-   "date": "2026-12-27"
+   "hash": "b5b7a92e06fa",
+   "date": "2026-12-28"
   },
   "index.html#d-news": {
-   "hash": "2dce3fe812c6",
-   "date": "2026-12-25"
+   "hash": "2ddcf9dc3018",
+   "date": "2026-12-28"
   },
   "world-cup/index.html#d-res-all": {
    "hash": "8520310bad34",
@@ -2163,16 +2163,16 @@
    "date": "2026-12-25"
   },
   "resorts/west/index.html#d-status": {
-   "hash": "91bd8b3b39fd",
-   "date": "2026-12-25"
+   "hash": "24d1ba5ac5f9",
+   "date": "2026-12-28"
   },
   "resorts/index.html#d-status": {
-   "hash": "dab3151470ff",
-   "date": "2026-12-27"
+   "hash": "b5b7a92e06fa",
+   "date": "2026-12-28"
   },
   "parks/index.html#d-status": {
-   "hash": "dab3151470ff",
-   "date": "2026-12-27"
+   "hash": "b5b7a92e06fa",
+   "date": "2026-12-28"
   }
  }
 }
