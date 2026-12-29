@@ -122,9 +122,9 @@
    "name": "たんばらスキーパーク（スキー場）",
    "pref": "群馬県",
    "official": "https://www.tambara.co.jp/winter/",
-   "text": "たんばランド(キッズパーク)2026年12月19日（土）～オープン延期について",
+   "text": "【2026年12月29日（火）オープン決定】たんばランド（キッズパーク）営業開始のお知らせ",
    "kind": "公式の表示",
-   "since": "2026-12-24"
+   "since": "2026-12-29"
   },
   {
    "slug": "ishiuchi",
@@ -167,9 +167,9 @@
    "name": "ダイナランドスキー場",
    "pref": "岐阜県",
    "official": "https://www.dynaland.co.jp/",
-   "text": "ダイナランド好評営業中 オープニングキャンペーン実施中【駐車場無料 2026年12月11日（金）まで】【リフト券割引 2026年12月13日（日）まで】",
+   "text": "2026年12月29日（火） ファミリースノーエリア『Baboon』営業開始",
    "kind": "公式の表示",
-   "since": "2026-12-10"
+   "since": "2026-12-29"
   },
   {
    "slug": "yakebitai",
@@ -212,9 +212,9 @@
    "name": "蔵王温泉スキー場",
    "pref": "山形県",
    "official": "https://zaomountainresort.com/ski/",
-   "text": "中央ゲレンデ 営業中 一部滑走不可",
+   "text": "上の台ゲレンデ 営業中 一部滑走不可",
    "kind": "公式の表示",
-   "since": "2026-12-23"
+   "since": "2026-12-29"
   }
  ],
  "events": [
@@ -1916,6 +1916,24 @@
  },
  "news": [
   {
+   "date": "2026-12-29",
+   "title": "たんばらスキーパーク（スキー場）の公式の営業案内が変わりました：【2026年12月29日（火）オープン決定】たんばランド（キッズパーク）営業開始のお知らせ",
+   "url": "https://www.tambara.co.jp/winter/",
+   "src": "たんばらスキーパーク（スキー場）"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "ダイナランドスキー場の公式の営業案内が変わりました：2026年12月29日（火） ファミリースノーエリア『Baboon』営業開始",
+   "url": "https://www.dynaland.co.jp/",
+   "src": "ダイナランドスキー場"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "蔵王温泉スキー場の公式の営業案内が変わりました：上の台ゲレンデ 営業中 一部滑走不可",
+   "url": "https://zaomountainresort.com/ski/",
+   "src": "蔵王温泉スキー場"
+  },
+  {
    "date": "2026-12-28",
    "title": "札幌国際スキー場の公式の営業案内が変わりました：雪遊び広場\"SNOW PLAYGROUND\"大好評営業中",
    "url": "https://www.sapporo-kokusai.jp/",
@@ -2076,39 +2094,21 @@
    "title": "たんばらスキーパーク（スキー場）の公式の営業案内が変わりました：【営業再開】2026年12月17日（木）より再オープン決定",
    "url": "https://www.tambara.co.jp/winter/",
    "src": "たんばらスキーパーク（スキー場）"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "野沢温泉スキー場の公式の営業案内が変わりました：2026年12月12日（土）～ゲレンデオープンまでの間、観光ゴンドラの営業をいたします。",
-   "url": "https://nozawaski.com/",
-   "src": "野沢温泉スキー場"
-  },
-  {
-   "date": "2026-12-14",
-   "title": "2026年12月13日のチェルビニア（イタリア）のW杯 女子スノーボードクロスの結果を載せました",
-   "url": "/world-cup/snowboard-cross/",
-   "src": "FIS"
-  },
-  {
-   "date": "2026-12-14",
-   "title": "2026年12月13日のチェルビニア（イタリア）のW杯 男子スノーボードクロスの結果を載せました",
-   "url": "/world-cup/snowboard-cross/",
-   "src": "FIS"
   }
  ],
  "log": [],
  "changed": {
   "index.html#d-week": {
-   "hash": "7c5f9fc58f5c",
-   "date": "2026-12-28"
+   "hash": "f8165a411d21",
+   "date": "2026-12-29"
   },
   "index.html#d-latest": {
    "hash": "50c4dd972c56",
    "date": "2026-12-20"
   },
   "index.html#d-resorts": {
-   "hash": "b5b7a92e06fa",
-   "date": "2026-12-28"
+   "hash": "abd71128a7f3",
+   "date": "2026-12-29"
   },
   "index.html#d-news": {
    "hash": "2ddcf9dc3018",
@@ -2159,20 +2159,20 @@
    "date": "2026-12-25"
   },
   "resorts/nagano/index.html#d-status": {
-   "hash": "ff174c9902c0",
-   "date": "2026-12-25"
+   "hash": "c0c4bc0b5d85",
+   "date": "2026-12-29"
   },
   "resorts/west/index.html#d-status": {
-   "hash": "24d1ba5ac5f9",
-   "date": "2026-12-28"
+   "hash": "57c897792323",
+   "date": "2026-12-29"
   },
   "resorts/index.html#d-status": {
-   "hash": "b5b7a92e06fa",
-   "date": "2026-12-28"
+   "hash": "abd71128a7f3",
+   "date": "2026-12-29"
   },
   "parks/index.html#d-status": {
-   "hash": "b5b7a92e06fa",
-   "date": "2026-12-28"
+   "hash": "abd71128a7f3",
+   "date": "2026-12-29"
   }
  }
 }
