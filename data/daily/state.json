@@ -2099,16 +2099,16 @@
  "log": [],
  "changed": {
   "index.html#d-week": {
-   "hash": "d2e89974709b",
-   "date": "2026-12-30"
+   "hash": "688c63c35413",
+   "date": "2026-12-31"
   },
   "index.html#d-latest": {
    "hash": "50c4dd972c56",
    "date": "2026-12-20"
   },
   "index.html#d-resorts": {
-   "hash": "65feb5e1b2a2",
-   "date": "2026-12-30"
+   "hash": "7021ee02e1a2",
+   "date": "2026-12-31"
   },
   "index.html#d-news": {
    "hash": "2ddcf9dc3018",
@@ -2151,8 +2151,8 @@
    "date": "2026-12-25"
   },
   "resorts/kanto/index.html#d-status": {
-   "hash": "0c07fc45ce6a",
-   "date": "2026-12-30"
+   "hash": "16c63bff7924",
+   "date": "2026-12-31"
   },
   "resorts/niigata/index.html#d-status": {
    "hash": "6069215922b5",
@@ -2167,12 +2167,12 @@
    "date": "2026-12-30"
   },
   "resorts/index.html#d-status": {
-   "hash": "65feb5e1b2a2",
-   "date": "2026-12-30"
+   "hash": "7021ee02e1a2",
+   "date": "2026-12-31"
   },
   "parks/index.html#d-status": {
-   "hash": "65feb5e1b2a2",
-   "date": "2026-12-30"
+   "hash": "7021ee02e1a2",
+   "date": "2026-12-31"
   }
  }
 }
